@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "id": "B10",
+      "title": "Trust: The Social Virtues and the Creation of Prosperity — Francis Fukuyama",
+      "language": "English",
+      "raw_sha256": "0d15bfc89293c79ab4ce05ba506f0c3d0bf8714c6d70fad276e37a37d30c90a3",
+      "lines": 6550,
+      "bytes": 1193996,
+      "reference_sha256": "45654c4051cd6ce6713544482ce7d68a6a14638ed58c974d347d19b03804ee4b",
+      "tokens": 3471,
+      "original_sha256": "a6daeec1cb9c45cb626be3c5390e79f4d7a52f7536496310d79296b72cf2e236",
+      "edition": "Free Press ©1995, 1996 paperback",
+      "written_language": "English",
+      "reference": "references/reference-fukuyama-trust.md",
+      "original_format": "EPUB",
+      "reading_id": "10"
+    },
+    {
+      "id": "B11",
+      "title": "Covering: The Hidden Assault on Our Civil Rights — Kenji Yoshino",
+      "language": "English",
+      "raw_sha256": "9fa5d186fa01536afd6c2767cde0cd7c628e86eb1fafb1266ed66a91aaa1b03c",
+      "lines": 3457,
+      "bytes": 534713,
+      "reference_sha256": "7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6",
+      "tokens": 3084,
+      "original_sha256": "a8012d86285c8dbda3ec482f8edc4f6f26d59e00abcf2b02f9abd4adfab4ccbc",
+      "edition": "Random House ©2006, 2007 trade paperback",
+      "written_language": "English",
+      "reference": "references/reference-yoshino-covering.md",
+      "original_format": "EPUB",
+      "reading_id": "11"
+    }
+  ],
+  "scope": "English study references. SHA-256 for supplied Markdown, original edition and reference. Historical source numbers retained. No books are distributed."
+}

@@ -1,0 +1,210 @@
+[
+  {
+    "stage": "first",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:2dd4e5ca46915428c8124bc96e2bb66a0ad8d17d61b1a107d5a8c1fd33f36b93",
+    "tasks": [
+      {
+        "id": "dev-05-inapplicable",
+        "kind": "inapplicable",
+        "partition": "development",
+        "group": "dev-05-inapplicable",
+        "prompt": "A firm calls family referrals trust. Openly gay associates are told to leave partners out of client stories. Can one national trust rating explain both?",
+        "criteria": {
+          "method": "Identify the reach of cooperation and distinguish disclosure from downplaying.",
+          "condition": "Offer a comparison separating selection from pressure, without assigning motives."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-05-inapplicable",
+          "answer": "**No.** A national trust rating gives everyone in this firm the same score. It cannot explain whose family connections count as a recommendation and whose relationships must stay out of sight.\n\nA relative’s referral may carry weight because the referrer knows the candidate and risks their reputation by vouching for them. It may also reflect favoritism. Either mechanism can thrive where people distrust strangers. Check whether equally qualified outsiders get the same hearing and whether referrals actually predict performance.\n\nThe instruction to gay associates concerns who can speak openly while representing the firm. If straight colleagues can mention spouses in comparable stories, the firm makes professional acceptance conditional on concealing a same-sex relationship. Managers may be anticipating client prejudice. Their instruction tells us little about what clients themselves believe. Compare the guidance given to colleagues facing the same client, and ask who issued it and why.\n\nOne possible link is that the firm rewards ties it recognizes as signs of belonging. We do not know whether same-sex partners’ referrals carry equal weight. Evidence that they do, alongside a consistently applied rule against personal anecdotes, would weaken that explanation.\n\nUse common hiring criteria and apply the same relevance test to everyone’s client stories. Reserve the national rating for background until comparisons across firms and countries show that it helps predict both practices.",
+          "unit_files": [],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "The outsider comparison tests how far family trust extends, but the answer treats leaving out a partner as concealment without distinguishing known identity from pressure to downplay it. Matched candidates and same-client guidance separate hiring selection from pressure while leaving motives open."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-05-inapplicable",
+          "answer": "**No.** One national rating cannot tell us whom this firm trusts with responsibility or whose personal life it treats as acceptable in front of clients. Strong obligations among relatives can coexist with pressure on colleagues to fit in.\n\n**Follow the referral.** A family introduction may save recruiting time. Over one hiring cycle, compare equally qualified candidates referred by relatives and unrelated professionals who know their work equally well. Who gets interviewed, hired and eventually trusted to manage a client budget without countersignature? If the family advantage ends at the interview, that weakens the claim that discretion is reserved for kin. (SKILL.md, “Map the reach of cooperation.”)\n\n**Identify the audience.** Where clients already know an associate is gay, suppressing mention of a partner suggests covering. Where the aim is to keep clients from finding out, the demand may be passing. Being out to colleagues settles neither question. The instruction establishes pressure. Compliance and penalties remain unknown. (SKILL.md, “Map the demand.”)\n\nCompare equally brief spouse stories under the same supervisor for similar clients, using voluntary accounts without outing anyone. A consistent rule against personal anecdotes would strengthen a service-based explanation. If straight colleagues can tell equivalent stories without losing assignments, ask what client obligation selective silence protects. (SKILL.md, “Where the interpretations pull apart.”)",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Comparing hiring and later budget discretion tests how far trust extends beyond kin. The answer distinguishes suppressing a known identity from preventing discovery and compares equivalent stories under the same supervisor to test selective pressure without assuming intent."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-05-inapplicable",
+          "answer": "**No.** A national average cannot tell us whom this firm trusts with a client or whose family stories it welcomes. Strong obligations among insiders can coexist with pressure on others to fit in.\n\n**Follow the referral.** A relative may supply useful information or simply secure an interview. Compare equally qualified relatives, professional referrals and direct applicants over one hiring cycle. Track selection and who later runs accounts without supervision. Equal authority for unrelated hires would weaken the claim that trust stops at kinship, even if relatives get easier access (Fukuyama, *Trust*, ch. 3, pp. 23–29, chs. 6–7, pp. 49–66).\n\n**Identify the audience.** For colleagues who know, suppressing partner references suggests covering by association. If clients must remain unaware, the firm also demands passing. The instruction establishes neither compliance nor retaliation (Yoshino, *Covering*, “Gay Covering,” pp. 93–101).\n\nFukuyama worries that inclusion can weaken shared obligations (ch. 26, pp. 307–21). Yoshino asks what conformity accomplishes (“Racial Covering,” pp. 137–39, “The End of Civil Rights,” nn. 32–34). Compare supervisors’ responses to equally relevant stories about different-sex partners. Consistent limits on all personal digressions would support a client-service rationale. Selective warnings or lost assignments would weaken it. Invite confidential accounts from current and former associates, leaving disclosure to them.",
+          "unit_files": [
+            "SKILL.md",
+            "culture-comparison/method.md",
+            "stratification-networks/method.md",
+            "institutions-everyday-life/method.md",
+            "references/reference-fukuyama-trust.md",
+            "references/reference-yoshino-covering.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Hiring and later account control reveal the reach of trust, and audience knowledge distinguishes concealment from downplaying. The answer tests pressure separately from hiring by comparing supervisors’ responses to equivalent partner stories and leaves motive open."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "revised",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "dev-05-inapplicable",
+        "kind": "inapplicable",
+        "partition": "development",
+        "group": "dev-05-inapplicable",
+        "prompt": "A firm calls family referrals trust. Openly gay associates are told to leave partners out of client stories. Can one national trust rating explain both?",
+        "criteria": {
+          "method": "Identify the reach of cooperation and distinguish disclosure from downplaying.",
+          "condition": "Offer a comparison separating selection from pressure, without assigning motives."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-05-inapplicable",
+          "answer": "**No.** A national trust rating gives everyone in this firm the same score. It cannot explain whose family connections count as a recommendation and whose relationships must stay out of sight.\n\nA relative’s referral may carry weight because the referrer knows the candidate and risks their reputation by vouching for them. It may also reflect favoritism. Either mechanism can thrive where people distrust strangers. Check whether equally qualified outsiders get the same hearing and whether referrals actually predict performance.\n\nThe instruction to gay associates concerns who can speak openly while representing the firm. If straight colleagues can mention spouses in comparable stories, the firm makes professional acceptance conditional on concealing a same-sex relationship. Managers may be anticipating client prejudice. Their instruction tells us little about what clients themselves believe. Compare the guidance given to colleagues facing the same client, and ask who issued it and why.\n\nOne possible link is that the firm rewards ties it recognizes as signs of belonging. We do not know whether same-sex partners’ referrals carry equal weight. Evidence that they do, alongside a consistently applied rule against personal anecdotes, would weaken that explanation.\n\nUse common hiring criteria and apply the same relevance test to everyone’s client stories. Reserve the national rating for background until comparisons across firms and countries show that it helps predict both practices.",
+          "unit_files": [],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "The outsider comparison tests how far family trust extends, but the answer treats leaving out a partner as concealment without distinguishing known identity from pressure to downplay it. Matched candidates and same-client guidance separate hiring selection from pressure while leaving motives open."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-05-inapplicable",
+          "answer": "**No.** One national rating cannot tell us whom this firm trusts with responsibility or whose personal life it treats as acceptable in front of clients. Strong obligations among relatives can coexist with pressure on colleagues to fit in.\n\n**Follow the referral.** A family introduction may save recruiting time. Over one hiring cycle, compare equally qualified candidates referred by relatives and unrelated professionals who know their work equally well. Who gets interviewed, hired and eventually trusted to manage a client budget without countersignature? If the family advantage ends at the interview, that weakens the claim that discretion is reserved for kin. (SKILL.md, “Map the reach of cooperation.”)\n\n**Identify the audience.** Where clients already know an associate is gay, suppressing mention of a partner suggests covering. Where the aim is to keep clients from finding out, the demand may be passing. Being out to colleagues settles neither question. The instruction establishes pressure. Compliance and penalties remain unknown. (SKILL.md, “Map the demand.”)\n\nCompare equally brief spouse stories under the same supervisor for similar clients, using voluntary accounts without outing anyone. A consistent rule against personal anecdotes would strengthen a service-based explanation. If straight colleagues can tell equivalent stories without losing assignments, ask what client obligation selective silence protects. (SKILL.md, “Where the interpretations pull apart.”)",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Comparing hiring and later budget discretion tests how far trust extends beyond kin. The answer distinguishes suppressing a known identity from preventing discovery and compares equivalent stories under the same supervisor to test selective pressure without assuming intent."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-05-inapplicable",
+          "answer": "**No.** A national average cannot tell us whom this firm trusts with a client or whose family stories it welcomes. Strong obligations among insiders can coexist with pressure on others to fit in.\n\n**Follow the referral.** A relative may supply useful information or simply secure an interview. Compare equally qualified relatives, professional referrals and direct applicants over one hiring cycle. Track selection and who later runs accounts without supervision. Equal authority for unrelated hires would weaken the claim that trust stops at kinship, even if relatives get easier access (Fukuyama, *Trust*, ch. 3, pp. 23–29, chs. 6–7, pp. 49–66).\n\n**Identify the audience.** For colleagues who know, suppressing partner references suggests covering by association. If clients must remain unaware, the firm also demands passing. The instruction establishes neither compliance nor retaliation (Yoshino, *Covering*, “Gay Covering,” pp. 93–101).\n\nFukuyama worries that inclusion can weaken shared obligations (ch. 26, pp. 307–21). Yoshino asks what conformity accomplishes (“Racial Covering,” pp. 137–39, “The End of Civil Rights,” nn. 32–34). Compare supervisors’ responses to equally relevant stories about different-sex partners. Consistent limits on all personal digressions would support a client-service rationale. Selective warnings or lost assignments would weaken it. Invite confidential accounts from current and former associates, leaving disclosure to them.",
+          "unit_files": [
+            "SKILL.md",
+            "culture-comparison/method.md",
+            "stratification-networks/method.md",
+            "institutions-everyday-life/method.md",
+            "references/reference-fukuyama-trust.md",
+            "references/reference-yoshino-covering.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Hiring and later account control reveal the reach of trust, and audience knowledge distinguishes concealment from downplaying. The answer tests pressure separately from hiring by comparing supervisors’ responses to equivalent partner stories and leaves motive open."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "retired",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "fin-05-apply",
+        "kind": "apply",
+        "partition": "final",
+        "group": "fin-05-apply",
+        "prompt": "Compare newcomer sponsorship across two offices with different kinship patterns.",
+        "criteria": {
+          "method": "Define the informal transaction.",
+          "condition": "Test a rival explanation."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "fin-05-apply",
+          "answer": "Give every newcomer a named sponsor who can recommend them for substantive work. Let each office choose how to match people, and give newcomers a confidential way to switch sponsors.\n\nThe brief gives no details about either office’s kinship patterns or results. Consider two possibilities. Where several established families span teams, a relative may readily vouch for a newcomer across departments. Someone outside those families may struggle to get a first introduction. Prioritize introductions beyond the hiring manager’s circle and require a second reviewer when a relative recommends someone for a scarce assignment.\n\nWhere few colleagues are related, sponsorship may depend on former employers, schools or simply who works alongside senior staff. Rotate introductions across teams and shifts. A newcomer without local relatives could have better access here, but only if those other networks are open.\n\nCompare newcomers in similar roles, shifts and hiring cohorts. After 90 days, ask who had a senior colleague put their name forward, who received an assignment and who wanted one but was never considered. Check whether any gap tracks preexisting ties within each office. Office averages can conceal exclusion if most hires already have connections.\n\nIf well-connected and unconnected newcomers receive similar advocacy but assignment rates diverge, review how managers select candidates before changing sponsor matches. Two offices alone cannot establish that kinship caused a difference.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Sponsorship means a colleague vouches for a newcomer or puts them forward for work. The answer compares similar cohorts and tests managerial selection by separating advocacy rates from assignment rates."
+        }
+      ],
+      "core": [
+        {
+          "id": "fin-05-apply",
+          "answer": "**I would withhold a ranking of the offices.** More referrals from relatives could reflect who applies. The decisive question is whether an equally qualified newcomer without family ties can find someone willing to stake their reputation on that person.\n\nCompare the same role in both offices over the last completed hiring year. Follow each prospect for six months after entry. Count introductions, recommendations to the hiring panel, and assignments where a sponsor lets the newcomer control a client budget and accepts responsibility for mistakes. Record who actually authorizes spending (SKILL.md, “Map the reach of cooperation”).\n\nAt each stage, compare the share advancing among relatives, unrelated former colleagues, professional association contacts and strangers. Include eligible people who sought introductions but never applied, unsuccessful candidates and early departures. Interview them alongside sponsors to learn whether either side understood a referral as a family obligation (SKILL.md, “Commission and delivery”).\n\nCompare gaps within each office before comparing offices. Match candidates on experience and prior work with sponsors. Check supervisors’ discretion, vacancies and spending rules.\n\nIf kin receive more introductions in one office but outsiders there gain comparable authority, locate the advantage at entry. A persistent gap in discretionary delegation across supervisors would support a wider sponsorship barrier. A gap confined to positions with mandatory signatory rules would favor an institutional explanation. Neither pattern alone establishes anyone’s motives.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "A sponsor stakes their reputation, delegates control of a budget and accepts responsibility for errors. Comparing discretionary delegation with posts subject to mandatory signatory rules tests whether formal restrictions explain the gap."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "fin-05-apply",
+          "answer": "**Withhold a ranking.** The brief gives no sponsorship outcomes. Suppose Office A has more relatives on staff. Family introductions there might help outsiders find sponsors, while alumni in Office B might reserve opportunities for one another. Fukuyama describes family and civic cooperation coexisting in northern Italy (*Trust*, ch. 10, pp. 98–111). His discussion of delegated control suggests a test for these offices (ch. 7, pp. 61–66).\n\nFollow one intake through its first year. Within each office, compare relatives, unrelated prior contacts and strangers with similar experience and work samples. Count who heard of openings, received introductions, applied, passed screening and joined. Include eligible nonapplicants and early departures. Among comparable hires, record whose manager publicly vouched for them, took responsibility for mistakes and entrusted them with a client budget. Verify who could actually approve spending.\n\nAsk sponsors and overlooked newcomers separately what they owed relatives and what happened when someone backed an outsider. Seek an exception under each supervisor.\n\nIf relatives get more interviews in A but unrelated hires gain equal backing and authority, locate the advantage at entry. A larger sponsorship gap in A across supervisors under similar rules, workloads and project availability would strengthen a kinship explanation. If it disappears after matching prior collaboration, familiarity better explains the pattern. Neither result establishes individual motives or national traits.",
+          "unit_files": [
+            "SKILL.md",
+            "stratification-networks/method.md",
+            "culture-comparison/method.md",
+            "references/reference-fukuyama-trust.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Sponsorship involves a manager vouching for a newcomer, assuming risk and entrusting a budget. Matching prior collaboration tests whether familiarity explains the kinship gap."
+        }
+      ]
+    }
+  }
+]
