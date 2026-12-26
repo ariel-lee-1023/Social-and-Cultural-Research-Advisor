@@ -3,18 +3,18 @@
   "independent_final": false,
   "retrieval_experiment": {
     "core_references": {
-      "score": 8,
+      "score": 12,
       "all_criteria_passed": true,
       "provider_total_tokens": null,
-      "retrieved_characters": 64781,
+      "retrieved_characters": 83514,
       "missed_qualifications": 0
     }
   },
   "passed": true,
   "totals": {
-    "baseline": 8,
-    "core": 8,
-    "core_references": 8
+    "baseline": 12,
+    "core": 12,
+    "core_references": 12
   },
   "per_task": {
     "dev-05-inapplicable": {
@@ -33,6 +33,16 @@
       "core_references": 2
     },
     "portable-5-unsupported": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "intake-5-1": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "intake-5-2": {
       "baseline": 2,
       "core": 2,
       "core_references": 2

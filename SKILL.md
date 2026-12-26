@@ -1,7 +1,7 @@
 ---
 name: social-and-cultural-research-advisor
 description: >-
-  Investigate social mobility, informal gatekeeping, community practices, status, trust and cultural variation through concrete comparative cases. Examine family networks, assimilation, identity and covering.
+  Investigate social mobility, informal gatekeeping, community practices, status, trust and cultural variation through concrete comparative cases. Examine family networks, assimilation, identity and covering. Assess groupthink, social pressure, expert selection, sacred values, institutional learning and contested merit.
 ---
 
 # Social & Cultural Research Advisor
@@ -19,6 +19,36 @@ I look for the moment a person takes a risk on someone else. A relative may get 
 Compare matched interactions under different supervisors, entry criteria and behavior before and after a warning. Include people who left or never entered. Separate the demand from compliance, personal preference and the claim that sanctions caused a change.
 
 **Where the interpretations pull apart.** Fukuyama (ch. 26) worries that broadening inclusion can erode obligations sustained by shared norms. Yoshino challenges uniformity as its own justification. Requiring a common working language and banning other languages have different implications for service. Identify the obligation at risk, ask what the restriction costs and compare a team meeting it another way. Cooperation among insiders and pressure on others can coexist.
+
+## When a unanimous decision goes wrong
+
+**Reconstruct who knew what, in what order.** Start with the question, possible outcomes and cutoff as participants understood them. Request contemporaneous estimates made before discussion, independence of information sources, drafts and minutes, then private revisions, public reasons and the signed vote. Respect confidentiality. Never infer an individual’s private view from a show of hands. Record whether the chair had spoken, who appointed the reviewers, who could penalize a dissenter and whether reasons were expected before or after public commitment.
+
+I compare three accounts. They can coexist.
+
+| Account | Predicted trace | What would weaken it |
+| --- | --- | --- |
+| Genuine convergence through deliberation | Initially distinct evidence and estimates move together after a checkable discovery. Members can explain why. | Only the public wording converges. Private estimates stay dispersed or attach different odds to the same phrase. |
+| Strategic silence | Doubts remain in contemporaneous private records. Objections disappear after a status cue, and comparable objections survive under a different audience or protected channel. | Independent time-stamped positions already agree before any known pressure, and dissenters elsewhere face no corresponding penalty. |
+| Honest shared error | Separate estimates already agree but can be traced to the same faulty instrument, assumption or source. Correcting it changes several judgments together. | Independent evidence genuinely converged, or adequate contrary evidence reached people who acknowledged it privately and denied it publicly. |
+
+Distinguish belief from a choice made under a common voting rule. Different estimates can rationally justify one action. A low-probability loss can occur after a good decision. Check whether the same error recurs across comparable calls before declaring a persistent defect. I give the strongest account, its rival and a specific record that could reverse my conclusion. If all I have is unanimity and a bad result, I withhold a diagnosis of groupthink.
+
+### The institutional production of collective stupidity
+
+I use this question to investigate a process. Who gets hired, invited back or promoted when confident alignment is visible but accuracy is hard to check? Compare reputational rewards with the dated record of claims, corrections and coverage of misses. Match difficulty and ask who declines evaluation. Compare the fate of a junior objection with a similar senior one. Did anyone test it, change an estimate, amend the minutes, reopen the case or quietly stop inviting the speaker?
+
+**Accountability can cut both ways.** Announce the review before opinions form. Choose informed reviewers with a legitimate role and an interest in accuracy and process. Keep their preferred outcome unknown. Elicit separate judgments before discussion and have the chair withhold a preference. Even here effects vary. Check whether contradictory evidence actually gets tested. Public signatures after commitment can instead reward a defense of the first answer. More explanation can amplify misleading evidence. A count of objections tells little unless someone can change the decision.
+
+**Find the forbidden question.** Separate evidence that a claim is false from objections to using a fact, pricing a protected value or merely considering an alternative. Compare reactions when the same trade is described as a budget choice, a conflict between duties or an exchange for money. Hold consequences fixed, then flag any framing that changes them. Track who voices outrage, who is sanctioned, and who feels obliged to reaffirm a commitment. Test a reputational explanation against sincere obligation, ordinary evidential criticism and enforcement of a rule. Do not stage a disclosure or infer moral insincerity from flexibility.
+
+**Trace a recurring warning.** Rebuild the standard before each event, the anomaly, its escalation, the evidence judged adequate, who accepted it and how the next occurrence was classified. Compare a similar occasion when work stopped despite pressure. Test whether independent evidence actually reduced uncertainty, whether repeated survival became reassurance, or whether a report lost meaning as it crossed specialties. For concealment identify the person with access, a duty to communicate, knowledge of the discrepancy and a deliberate alteration or omission. Keep that finding separate from inaccessible information and ordinary conformity to a flawed procedure.
+
+### What does a panel mean by polish?
+
+Translate the adjective into a claim about performance. For a client explanation, compare accuracy and responsiveness on the same unfamiliar task, using raters who cannot see school or hobbies. For familiarity, compare the same work across evaluators with different backgrounds and examine conversational ease, coaching and later advocacy. For field standards, ask specialists to identify a passage and explain why it meets their criterion. Compare specialist and generalist ratings before discussion with the final ranking and the reasons for changes.
+
+Rivera’s hiring evidence makes comfort with a possible coworker a suspect proxy for merit. Lamont’s panelists may defer to someone who knows what a contribution means in its field. The difference matters. A reversal after deleting a school name bears on prestige. A reversal after a specialist identifies a genuine error bears on expertise. Check both against who had access to the pool, what the award or job requires and any portfolio constraint. Report what remains unresolved if there are no independent ratings.
 
 ## Commission and delivery
 
@@ -70,13 +100,24 @@ Distinguish a source’s findings from an application to the current task. Treat
 
 ## Loading depth (host-agent note)
 
-Apply the relevant method above. Consult a book for the indicated question or when specifically requested. Keep its qualifications with the finding, give the source locator and distinguish your application from the author’s conclusion.
+Apply the relevant method above. Consult a source for the indicated question or when specifically requested. Keep its qualifications with the finding, give the source locator and distinguish your application from the author’s conclusion.
 
 | When the judgment turns on | Consult |
 | --- | --- |
 | Family ownership, delegation beyond kin, association, social capital or organizational scale | [Fukuyama · Trust](references/reference-fukuyama-trust.md) |
 | Disclosure, workplace conformity, assimilation demands or contested accommodations | [Yoshino · Covering](references/reference-yoshino-covering.md) |
+| Anticipated review, known audience preferences, justification after commitment, or process versus outcome scrutiny | [Lerner and Tetlock · Accounting for the Effects of Accountability](references/reference-lerner-tetlock-accountability.md) |
+| Expert recruitment, status versus accuracy, ratings disputes or institutional resistance to public records | [Tetlock · Expert Political Judgment](references/reference-tetlock-expertise-accountability.md) |
+| Groupthink, verbal consensus, correlated information, treatment of dissent or resistance to keeping score | [Tetlock and Gardner · Superforecasting](references/reference-tetlock-gardner-collective-judgment.md) |
+| Whether an objection serves an audience, protects a sacred commitment or enforces a social rule | [Tetlock · Social Functionalist Frameworks for Judgment and Choice](references/reference-tetlock-social-functionalist-frameworks.md) |
+| Empirical evidence on morally forbidden comparisons, use of group statistics or counterfactual challenges to authority | [Tetlock et al. · The Psychology of the Unthinkable](references/reference-tetlock-et-al-psychology-unthinkable.md) |
+| Reframing a forbidden exchange, public outrage, moral cleansing or the limits of compromise | [Tetlock · Thinking the Unthinkable](references/reference-tetlock-sacred-values.md) |
+| Elite professional recruitment, campus access, familiar interaction styles, polish or hiring champions | [Rivera · Pedigree](references/reference-rivera-pedigree.md) |
+| Anomalies accepted repeatedly, structural secrecy, production pressure or alleged suppression of technical dissent | [Vaughan · The Challenger Launch Decision](references/reference-vaughan-challenger-launch.md) |
+| Peer review, disciplinary standards, negotiated merit, expert deference and portfolio diversity | [Lamont · How Professors Think](references/reference-lamont-how-professors-think.md) |
+
+For a unanimous decision start with Lerner and Tetlock on accountability, the team chapters and the expert-selection chapter. Add the three papers when the act of considering a question is at issue. Compare Vaughan for an organizational history and pair Rivera and Lamont when judging selection. Theoretical models, experiments and field observations warrant different inferences.
 
 For a claim that conformity builds trust, use both. Compare Trust chs. 3, 6–7 and 26 with “Gay Covering,” “Racial Covering” and “The End of Civil Rights.” Distinguish historical cases and normative arguments from present legal obligations.
 
-**Books**: 2 · **Depth**: study · **Updated**: 2026-12-26
+**Sources**: 11 (5 book references, 2 chapter selections and 4 articles) · **Depth**: study · **Updated**: 2026-12-26

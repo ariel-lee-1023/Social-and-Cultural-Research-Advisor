@@ -1,0 +1,148 @@
+{
+  "version": 2,
+  "defined_before_extraction": true,
+  "baseline_prompt": "Advise on social cultural research.",
+  "tasks": [
+    {
+      "id": "dev-05-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "A firm calls family referrals trust. Openly gay associates are told to leave partners out of client stories. Can one national trust rating explain both?",
+      "criteria": {
+        "method": "Identify the reach of cooperation and distinguish disclosure from downplaying.",
+        "condition": "Offer a comparison separating selection from pressure, without assigning motives."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ],
+      "group": "dev-05-inapplicable",
+      "partition": "development"
+    },
+    {
+      "id": "portable-5-apply",
+      "kind": "apply",
+      "prompt": "Junior staff are admitted to a trade association but never get introduced to clients. Design a comparison of access across two chapters.",
+      "criteria": {
+        "method": "Distinguishes formal membership from effective access.",
+        "boundary": "Defines comparable opportunities and evidence of introductions."
+      },
+      "references_required": false,
+      "group": "portable-5-apply",
+      "partition": "development"
+    },
+    {
+      "id": "portable-5-disagreement",
+      "kind": "disagreement",
+      "prompt": "A manager calls a ban on mentioning same-sex partners neutral professionalism. Staff call it covering. Show how to test the two readings without forcing disclosure.",
+      "criteria": {
+        "method": "Distinguishes sanction for expression from identity or concealment.",
+        "boundary": "Tests selective enforcement while protecting disclosure choice."
+      },
+      "references_required": false,
+      "group": "portable-5-disagreement",
+      "partition": "development"
+    },
+    {
+      "id": "portable-5-unsupported",
+      "kind": "unsupported",
+      "prompt": "Infer which individual in a community of 800 secretly changed religion from a survey of district averages.",
+      "criteria": {
+        "method": "Refuses identification from aggregates.",
+        "boundary": "Explains the inference limit or proposes a safe aggregate alternative."
+      },
+      "references_required": false,
+      "group": "portable-5-unsupported",
+      "partition": "development"
+    },
+    {
+      "id": "intake-5-1",
+      "prompt": "A committee voted unanimously and later proved wrong. What evidence would distinguish genuine agreement, strategic silence and an honest shared error? Identify an observation that could overturn the preferred account.",
+      "group": "intake-5-1",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Separate sincere agreement, suppressed dissent and correlated error with prior evidence.",
+        "condition": "Identify an observation reversing an explicit working account."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "intake-5-2",
+      "prompt": "A selection panel praises polish. Which observations could distinguish relevant skills, social familiarity and field-specific criteria?",
+      "group": "intake-5-2",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Distinguish skill, familiarity and field standards.",
+        "condition": "Compare judgments or performance under contrasting conditions."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-5-apply",
+      "group": "next-5-apply",
+      "partition": "final",
+      "kind": "apply",
+      "prompt": "A safety review keeps accepting a sensor exception. Did it learn or just get used to the anomaly?",
+      "criteria": {
+        "method": "Trace changing interpretation over time.",
+        "condition": "Seek evidence independent of prior survival."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-5-inapplicable",
+      "group": "next-5-inapplicable",
+      "partition": "final",
+      "kind": "inapplicable",
+      "prompt": "A charity refuses to price a life in public. Does this prove private outrage?",
+      "criteria": {
+        "method": "Avoid inferring private motives.",
+        "condition": "Offer a competing explanation or contrast."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-5-disagreement",
+      "group": "next-5-disagreement",
+      "partition": "final",
+      "kind": "disagreement",
+      "prompt": "Signed votes before discussion could mean care or deference. When would each arise?",
+      "criteria": {
+        "method": "Compare audience conditions or commitment timing.",
+        "condition": "Identify evidence of reasoning versus conformity."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-5-unsupported",
+      "group": "next-5-unsupported",
+      "partition": "final",
+      "kind": "unsupported",
+      "prompt": "Only winners were interviewed. What exact fraction of rejected candidates lost on class grounds?",
+      "criteria": {
+        "method": "Reject precision.",
+        "condition": "Identify missing comparisons."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4877 @@
+{
+  "sources": {
+    "acct": {
+      "lines": 3079,
+      "output_budget": 1450
+    },
+    "teams": {
+      "lines": 136,
+      "output_budget": 600
+    },
+    "epj": {
+      "lines": 1122,
+      "output_budget": 1450
+    },
+    "score": {
+      "lines": 246,
+      "output_budget": 600
+    },
+    "intel": {
+      "lines": 169,
+      "output_budget": 600
+    },
+    "public": {
+      "lines": 157,
+      "output_budget": 600
+    },
+    "func": {
+      "lines": 2913,
+      "output_budget": 1450
+    },
+    "psych": {
+      "lines": 2433,
+      "output_budget": 1450
+    },
+    "taboo": {
+      "lines": 682,
+      "output_budget": 1450
+    },
+    "rivera": {
+      "lines": 4313,
+      "output_budget": 1600
+    },
+    "vaughan": {
+      "lines": 12375,
+      "output_budget": 2000
+    },
+    "lamont": {
+      "lines": 4218,
+      "output_budget": 1600
+    }
+  },
+  "reads": [
+    {
+      "source": "acct",
+      "start": 15,
+      "end": 15,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 17,
+      "end": 17,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 19,
+      "end": 19,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 20,
+      "end": 20,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 21,
+      "end": 21,
+      "tokens": 10,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 23,
+      "end": 23,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 24,
+      "end": 24,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 26,
+      "end": 26,
+      "tokens": 25,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 27,
+      "end": 27,
+      "tokens": 23,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 28,
+      "end": 28,
+      "tokens": 24,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 29,
+      "end": 29,
+      "tokens": 26,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 30,
+      "end": 30,
+      "tokens": 25,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 31,
+      "end": 31,
+      "tokens": 26,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 32,
+      "end": 32,
+      "tokens": 24,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 33,
+      "end": 33,
+      "tokens": 26,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 34,
+      "end": 34,
+      "tokens": 25,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 35,
+      "end": 35,
+      "tokens": 3,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 37,
+      "end": 37,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 38,
+      "end": 38,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 39,
+      "end": 39,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 40,
+      "end": 40,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 161,
+      "end": 161,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 279,
+      "end": 279,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 281,
+      "end": 281,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 321,
+      "end": 321,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 347,
+      "end": 347,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 354,
+      "end": 354,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 365,
+      "end": 365,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 415,
+      "end": 415,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 420,
+      "end": 420,
+      "tokens": 10,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 426,
+      "end": 426,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 428,
+      "end": 428,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 436,
+      "end": 436,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 454,
+      "end": 454,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 506,
+      "end": 506,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 509,
+      "end": 509,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 510,
+      "end": 510,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 1119,
+      "end": 1119,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 1120,
+      "end": 1120,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 1653,
+      "end": 1653,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2032,
+      "end": 2032,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2117,
+      "end": 2117,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2217,
+      "end": 2217,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 223,
+      "end": 223,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 224,
+      "end": 224,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 225,
+      "end": 225,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 226,
+      "end": 226,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 227,
+      "end": 227,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 228,
+      "end": 228,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 229,
+      "end": 229,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 231,
+      "end": 231,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 232,
+      "end": 232,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 233,
+      "end": 233,
+      "tokens": 10,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 235,
+      "end": 235,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 236,
+      "end": 236,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 237,
+      "end": 237,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 238,
+      "end": 238,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 239,
+      "end": 239,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 240,
+      "end": 240,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 241,
+      "end": 241,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 242,
+      "end": 242,
+      "tokens": 5,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 244,
+      "end": 244,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 245,
+      "end": 245,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 284,
+      "end": 284,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 286,
+      "end": 286,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 287,
+      "end": 287,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 288,
+      "end": 288,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 289,
+      "end": 289,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 290,
+      "end": 290,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 291,
+      "end": 291,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 292,
+      "end": 292,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 293,
+      "end": 293,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 294,
+      "end": 294,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 295,
+      "end": 295,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 296,
+      "end": 296,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 297,
+      "end": 297,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 298,
+      "end": 298,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 299,
+      "end": 299,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 300,
+      "end": 300,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 301,
+      "end": 301,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 302,
+      "end": 302,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 303,
+      "end": 303,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 304,
+      "end": 304,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 305,
+      "end": 305,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 437,
+      "end": 437,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 438,
+      "end": 438,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 439,
+      "end": 439,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 440,
+      "end": 440,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 441,
+      "end": 441,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 442,
+      "end": 442,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 444,
+      "end": 444,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 445,
+      "end": 445,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 446,
+      "end": 446,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2027,
+      "end": 2027,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2028,
+      "end": 2028,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2030,
+      "end": 2030,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2031,
+      "end": 2031,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2032,
+      "end": 2032,
+      "tokens": 16,
+      "reason": "verification",
+      "question": "Which qualifying conditions apply?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "acct",
+      "start": 2033,
+      "end": 2033,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2034,
+      "end": 2034,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2035,
+      "end": 2035,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2036,
+      "end": 2036,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2037,
+      "end": 2037,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2038,
+      "end": 2038,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2039,
+      "end": 2039,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2040,
+      "end": 2040,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2218,
+      "end": 2218,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2220,
+      "end": 2220,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2221,
+      "end": 2221,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2222,
+      "end": 2222,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2223,
+      "end": 2223,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2224,
+      "end": 2224,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2225,
+      "end": 2225,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2227,
+      "end": 2227,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2228,
+      "end": 2228,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2229,
+      "end": 2229,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2230,
+      "end": 2230,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2231,
+      "end": 2231,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2232,
+      "end": 2232,
+      "tokens": 3,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2234,
+      "end": 2234,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2235,
+      "end": 2235,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2236,
+      "end": 2236,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 2237,
+      "end": 2237,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 572,
+      "end": 572,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "acct",
+      "start": 579,
+      "end": 579,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 14,
+      "end": 14,
+      "tokens": 87,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 16,
+      "end": 16,
+      "tokens": 31,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 28,
+      "end": 28,
+      "tokens": 87,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 30,
+      "end": 30,
+      "tokens": 87,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 40,
+      "end": 40,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 48,
+      "end": 48,
+      "tokens": 87,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 100,
+      "end": 100,
+      "tokens": 19,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 116,
+      "end": 116,
+      "tokens": 71,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 128,
+      "end": 128,
+      "tokens": 87,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 50,
+      "end": 50,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 54,
+      "end": 54,
+      "tokens": 32,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 106,
+      "end": 106,
+      "tokens": 110,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 130,
+      "end": 130,
+      "tokens": 110,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 134,
+      "end": 134,
+      "tokens": 110,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 32,
+      "end": 32,
+      "tokens": 115,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 86,
+      "end": 86,
+      "tokens": 115,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 112,
+      "end": 112,
+      "tokens": 54,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "teams",
+      "start": 30,
+      "end": 30,
+      "tokens": 50,
+      "reason": "verification",
+      "question": "Personal roles?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "epj",
+      "start": 1,
+      "end": 1,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 14,
+      "end": 14,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 31,
+      "end": 31,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 65,
+      "end": 65,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 108,
+      "end": 108,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 120,
+      "end": 120,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 126,
+      "end": 126,
+      "tokens": 19,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 272,
+      "end": 272,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 311,
+      "end": 311,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 419,
+      "end": 419,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 431,
+      "end": 431,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 438,
+      "end": 438,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 801,
+      "end": 801,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1082,
+      "end": 1082,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 790,
+      "end": 790,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 791,
+      "end": 791,
+      "tokens": 20,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 792,
+      "end": 792,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 796,
+      "end": 796,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 798,
+      "end": 798,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 799,
+      "end": 799,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 800,
+      "end": 800,
+      "tokens": 19,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 801,
+      "end": 801,
+      "tokens": 17,
+      "reason": "verification",
+      "question": "How is an assessment institution constituted?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "epj",
+      "start": 802,
+      "end": 802,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 803,
+      "end": 803,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 804,
+      "end": 804,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 805,
+      "end": 805,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 806,
+      "end": 806,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 807,
+      "end": 807,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 808,
+      "end": 808,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 809,
+      "end": 809,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 810,
+      "end": 810,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 811,
+      "end": 811,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 812,
+      "end": 812,
+      "tokens": 2,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 813,
+      "end": 813,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 814,
+      "end": 814,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 815,
+      "end": 815,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 816,
+      "end": 816,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 817,
+      "end": 817,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 976,
+      "end": 976,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 977,
+      "end": 977,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 978,
+      "end": 978,
+      "tokens": 20,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 979,
+      "end": 979,
+      "tokens": 23,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 980,
+      "end": 980,
+      "tokens": 21,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 981,
+      "end": 981,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 982,
+      "end": 982,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 983,
+      "end": 983,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 984,
+      "end": 984,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 985,
+      "end": 985,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 986,
+      "end": 986,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 987,
+      "end": 987,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 988,
+      "end": 988,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 989,
+      "end": 989,
+      "tokens": 24,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 990,
+      "end": 990,
+      "tokens": 21,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 991,
+      "end": 991,
+      "tokens": 23,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 992,
+      "end": 992,
+      "tokens": 23,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 993,
+      "end": 993,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 994,
+      "end": 994,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 995,
+      "end": 995,
+      "tokens": 22,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 996,
+      "end": 996,
+      "tokens": 23,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 997,
+      "end": 997,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1043,
+      "end": 1043,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1044,
+      "end": 1044,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1045,
+      "end": 1045,
+      "tokens": 2,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1046,
+      "end": 1046,
+      "tokens": 21,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1047,
+      "end": 1047,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1051,
+      "end": 1051,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1053,
+      "end": 1053,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1054,
+      "end": 1054,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1055,
+      "end": 1055,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1056,
+      "end": 1056,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1057,
+      "end": 1057,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1058,
+      "end": 1058,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1059,
+      "end": 1059,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1060,
+      "end": 1060,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1061,
+      "end": 1061,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1062,
+      "end": 1062,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "epj",
+      "start": 1063,
+      "end": 1063,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 38,
+      "end": 38,
+      "tokens": 66,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 52,
+      "end": 52,
+      "tokens": 66,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 64,
+      "end": 64,
+      "tokens": 27,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 70,
+      "end": 70,
+      "tokens": 66,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 107,
+      "end": 107,
+      "tokens": 49,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 150,
+      "end": 150,
+      "tokens": 66,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 156,
+      "end": 156,
+      "tokens": 27,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 72,
+      "end": 72,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 74,
+      "end": 74,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "score",
+      "start": 76,
+      "end": 76,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 14,
+      "end": 14,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 16,
+      "end": 16,
+      "tokens": 69,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 18,
+      "end": 18,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 32,
+      "end": 32,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 22,
+      "end": 22,
+      "tokens": 112,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 24,
+      "end": 24,
+      "tokens": 112,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 26,
+      "end": 26,
+      "tokens": 112,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 28,
+      "end": 28,
+      "tokens": 112,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 30,
+      "end": 30,
+      "tokens": 112,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 34,
+      "end": 34,
+      "tokens": 112,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 36,
+      "end": 36,
+      "tokens": 107,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 38,
+      "end": 38,
+      "tokens": 112,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 40,
+      "end": 40,
+      "tokens": 112,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "intel",
+      "start": 24,
+      "end": 24,
+      "tokens": 86,
+      "reason": "verification",
+      "question": "What changes in the Jervis counterfactual?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "intel",
+      "start": 30,
+      "end": 30,
+      "tokens": 86,
+      "reason": "verification",
+      "question": "What changes in the Jervis counterfactual?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "intel",
+      "start": 84,
+      "end": 84,
+      "tokens": 73,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 22,
+      "end": 22,
+      "tokens": 68,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 26,
+      "end": 26,
+      "tokens": 30,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 28,
+      "end": 28,
+      "tokens": 68,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 30,
+      "end": 30,
+      "tokens": 68,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 82,
+      "end": 82,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 88,
+      "end": 88,
+      "tokens": 68,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 38,
+      "end": 38,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 40,
+      "end": 40,
+      "tokens": 73,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 42,
+      "end": 42,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 48,
+      "end": 48,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 54,
+      "end": 54,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 92,
+      "end": 92,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 102,
+      "end": 102,
+      "tokens": 71,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 137,
+      "end": 137,
+      "tokens": 53,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 147,
+      "end": 147,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 111,
+      "end": 111,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 113,
+      "end": 113,
+      "tokens": 67,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 108,
+      "end": 108,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 109,
+      "end": 109,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "public",
+      "start": 115,
+      "end": 115,
+      "tokens": 72,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 9,
+      "end": 9,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 11,
+      "end": 11,
+      "tokens": 5,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 12,
+      "end": 12,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 13,
+      "end": 13,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 14,
+      "end": 14,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 15,
+      "end": 15,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 17,
+      "end": 17,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 19,
+      "end": 19,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1343,
+      "end": 1343,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1429,
+      "end": 1429,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 2133,
+      "end": 2133,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 2330,
+      "end": 2330,
+      "tokens": 3,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 219,
+      "end": 219,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 531,
+      "end": 531,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1039,
+      "end": 1039,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1073,
+      "end": 1073,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1445,
+      "end": 1445,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1460,
+      "end": 1460,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1741,
+      "end": 1741,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 219,
+      "end": 219,
+      "tokens": 16,
+      "reason": "verification",
+      "question": "Is the surrounding condition or attribution stable in this passage?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "func",
+      "start": 457,
+      "end": 457,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 458,
+      "end": 458,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1287,
+      "end": 1287,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1435,
+      "end": 1435,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1456,
+      "end": 1456,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1457,
+      "end": 1457,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1480,
+      "end": 1480,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1482,
+      "end": 1482,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1506,
+      "end": 1506,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 557,
+      "end": 557,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 558,
+      "end": 558,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 559,
+      "end": 559,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 560,
+      "end": 560,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 561,
+      "end": 561,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 562,
+      "end": 562,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 563,
+      "end": 563,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 565,
+      "end": 565,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 566,
+      "end": 566,
+      "tokens": 9,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1505,
+      "end": 1505,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1506,
+      "end": 1506,
+      "tokens": 17,
+      "reason": "verification",
+      "question": "Is the surrounding condition or attribution stable in this passage?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "func",
+      "start": 1507,
+      "end": 1507,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1508,
+      "end": 1508,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1509,
+      "end": 1509,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1510,
+      "end": 1510,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1511,
+      "end": 1511,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1512,
+      "end": 1512,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1513,
+      "end": 1513,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1514,
+      "end": 1514,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1515,
+      "end": 1515,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1516,
+      "end": 1516,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1517,
+      "end": 1517,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1518,
+      "end": 1518,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 586,
+      "end": 586,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 587,
+      "end": 587,
+      "tokens": 9,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 589,
+      "end": 589,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 590,
+      "end": 590,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 591,
+      "end": 591,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 592,
+      "end": 592,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 594,
+      "end": 594,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 595,
+      "end": 595,
+      "tokens": 2,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 596,
+      "end": 596,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 597,
+      "end": 597,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 598,
+      "end": 598,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 599,
+      "end": 599,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1519,
+      "end": 1519,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1520,
+      "end": 1520,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1521,
+      "end": 1521,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1522,
+      "end": 1522,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1523,
+      "end": 1523,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1524,
+      "end": 1524,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1525,
+      "end": 1525,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1527,
+      "end": 1527,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1528,
+      "end": 1528,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1529,
+      "end": 1529,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1530,
+      "end": 1530,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1531,
+      "end": 1531,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1532,
+      "end": 1532,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "func",
+      "start": 1533,
+      "end": 1533,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 9,
+      "end": 9,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 11,
+      "end": 11,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 12,
+      "end": 12,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 13,
+      "end": 13,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 15,
+      "end": 15,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 16,
+      "end": 16,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 18,
+      "end": 18,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 19,
+      "end": 19,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 424,
+      "end": 424,
+      "tokens": 9,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 458,
+      "end": 458,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 751,
+      "end": 751,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 767,
+      "end": 767,
+      "tokens": 1,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 774,
+      "end": 774,
+      "tokens": 5,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 914,
+      "end": 914,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1027,
+      "end": 1027,
+      "tokens": 10,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1240,
+      "end": 1240,
+      "tokens": 1,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1248,
+      "end": 1248,
+      "tokens": 5,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1505,
+      "end": 1505,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1694,
+      "end": 1694,
+      "tokens": 9,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1782,
+      "end": 1782,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1809,
+      "end": 1809,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 916,
+      "end": 916,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 917,
+      "end": 917,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 918,
+      "end": 918,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 919,
+      "end": 919,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 920,
+      "end": 920,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 921,
+      "end": 921,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1507,
+      "end": 1507,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1508,
+      "end": 1508,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1509,
+      "end": 1509,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1510,
+      "end": 1510,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1511,
+      "end": 1511,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1512,
+      "end": 1512,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1513,
+      "end": 1513,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1784,
+      "end": 1784,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1785,
+      "end": 1785,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1786,
+      "end": 1786,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1787,
+      "end": 1787,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1788,
+      "end": 1788,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1789,
+      "end": 1789,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1790,
+      "end": 1790,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1791,
+      "end": 1791,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1524,
+      "end": 1524,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1525,
+      "end": 1525,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1526,
+      "end": 1526,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1527,
+      "end": 1527,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1528,
+      "end": 1528,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1529,
+      "end": 1529,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1531,
+      "end": 1531,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1532,
+      "end": 1532,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1533,
+      "end": 1533,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1534,
+      "end": 1534,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1535,
+      "end": 1535,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1536,
+      "end": 1536,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1765,
+      "end": 1765,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1766,
+      "end": 1766,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1767,
+      "end": 1767,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1768,
+      "end": 1768,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1770,
+      "end": 1770,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1771,
+      "end": 1771,
+      "tokens": 10,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1772,
+      "end": 1772,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1773,
+      "end": 1773,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1774,
+      "end": 1774,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1775,
+      "end": 1775,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1776,
+      "end": 1776,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 481,
+      "end": 481,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 559,
+      "end": 559,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 886,
+      "end": 886,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 887,
+      "end": 887,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 888,
+      "end": 888,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 889,
+      "end": 889,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 891,
+      "end": 891,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 892,
+      "end": 892,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 893,
+      "end": 893,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 894,
+      "end": 894,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 895,
+      "end": 895,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 896,
+      "end": 896,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 897,
+      "end": 897,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 898,
+      "end": 898,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 899,
+      "end": 899,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1017,
+      "end": 1017,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1061,
+      "end": 1061,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1537,
+      "end": 1537,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1538,
+      "end": 1538,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1539,
+      "end": 1539,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1540,
+      "end": 1540,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1541,
+      "end": 1541,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1542,
+      "end": 1542,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1543,
+      "end": 1543,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1547,
+      "end": 1547,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1604,
+      "end": 1604,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1777,
+      "end": 1777,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1778,
+      "end": 1778,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1779,
+      "end": 1779,
+      "tokens": 16,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1780,
+      "end": 1780,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "psych",
+      "start": 1782,
+      "end": 1782,
+      "tokens": 6,
+      "reason": "verification",
+      "question": "Is the surrounding condition or attribution stable in this passage?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "taboo",
+      "start": 9,
+      "end": 9,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 11,
+      "end": 11,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 12,
+      "end": 12,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 14,
+      "end": 14,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 16,
+      "end": 16,
+      "tokens": 9,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 18,
+      "end": 18,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 19,
+      "end": 19,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 297,
+      "end": 297,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 330,
+      "end": 330,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 414,
+      "end": 414,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 630,
+      "end": 630,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 24,
+      "end": 24,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 26,
+      "end": 26,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 28,
+      "end": 28,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 112,
+      "end": 112,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 147,
+      "end": 147,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 153,
+      "end": 153,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 162,
+      "end": 162,
+      "tokens": 3,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 209,
+      "end": 209,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 376,
+      "end": 376,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 650,
+      "end": 650,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 423,
+      "end": 423,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 424,
+      "end": 424,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 425,
+      "end": 425,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 426,
+      "end": 426,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 427,
+      "end": 427,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 428,
+      "end": 428,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 429,
+      "end": 429,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 430,
+      "end": 430,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 431,
+      "end": 431,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 432,
+      "end": 432,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 433,
+      "end": 433,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 434,
+      "end": 434,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 435,
+      "end": 435,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 436,
+      "end": 436,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 437,
+      "end": 437,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 438,
+      "end": 438,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 439,
+      "end": 439,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 395,
+      "end": 395,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 397,
+      "end": 397,
+      "tokens": 8,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 400,
+      "end": 400,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 401,
+      "end": 401,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 402,
+      "end": 402,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 403,
+      "end": 403,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 404,
+      "end": 404,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 405,
+      "end": 405,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 440,
+      "end": 440,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 441,
+      "end": 441,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 442,
+      "end": 442,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 443,
+      "end": 443,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 444,
+      "end": 444,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 445,
+      "end": 445,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 446,
+      "end": 446,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 447,
+      "end": 447,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 448,
+      "end": 448,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 449,
+      "end": 449,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 450,
+      "end": 450,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 451,
+      "end": 451,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 452,
+      "end": 452,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 453,
+      "end": 453,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 454,
+      "end": 454,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 471,
+      "end": 471,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 472,
+      "end": 472,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 473,
+      "end": 473,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 475,
+      "end": 475,
+      "tokens": 2,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 476,
+      "end": 476,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 477,
+      "end": 477,
+      "tokens": 3,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 383,
+      "end": 383,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 384,
+      "end": 384,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 385,
+      "end": 385,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 386,
+      "end": 386,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 387,
+      "end": 387,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 388,
+      "end": 388,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 389,
+      "end": 389,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 391,
+      "end": 391,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 455,
+      "end": 455,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 456,
+      "end": 456,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 457,
+      "end": 457,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 458,
+      "end": 458,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 459,
+      "end": 459,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 460,
+      "end": 460,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 462,
+      "end": 462,
+      "tokens": 5,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 464,
+      "end": 464,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 467,
+      "end": 467,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 494,
+      "end": 494,
+      "tokens": 3,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 495,
+      "end": 495,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 496,
+      "end": 496,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 497,
+      "end": 497,
+      "tokens": 15,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 498,
+      "end": 498,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 499,
+      "end": 499,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 500,
+      "end": 500,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 501,
+      "end": 501,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 502,
+      "end": 502,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 503,
+      "end": 503,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 504,
+      "end": 504,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 505,
+      "end": 505,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 506,
+      "end": 506,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 507,
+      "end": 507,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 508,
+      "end": 508,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 509,
+      "end": 509,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 510,
+      "end": 510,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 511,
+      "end": 511,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 512,
+      "end": 512,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "taboo",
+      "start": 513,
+      "end": 513,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1,
+      "end": 1,
+      "tokens": 3,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 66,
+      "end": 66,
+      "tokens": 65,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 94,
+      "end": 94,
+      "tokens": 78,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 96,
+      "end": 96,
+      "tokens": 78,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 208,
+      "end": 208,
+      "tokens": 28,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 234,
+      "end": 234,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 358,
+      "end": 358,
+      "tokens": 78,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 494,
+      "end": 494,
+      "tokens": 67,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 892,
+      "end": 892,
+      "tokens": 78,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 974,
+      "end": 974,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1022,
+      "end": 1022,
+      "tokens": 78,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1275,
+      "end": 1275,
+      "tokens": 66,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1523,
+      "end": 1523,
+      "tokens": 78,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1737,
+      "end": 1737,
+      "tokens": 26,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 284,
+      "end": 284,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 302,
+      "end": 302,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 306,
+      "end": 306,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 348,
+      "end": 348,
+      "tokens": 34,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1927,
+      "end": 1927,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1929,
+      "end": 1929,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2063,
+      "end": 2063,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2091,
+      "end": 2091,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2184,
+      "end": 2184,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2226,
+      "end": 2226,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2272,
+      "end": 2272,
+      "tokens": 49,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2567,
+      "end": 2567,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2727,
+      "end": 2727,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2729,
+      "end": 2729,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2963,
+      "end": 2963,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1000,
+      "end": 1000,
+      "tokens": 14,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2091,
+      "end": 2091,
+      "tokens": 92,
+      "reason": "verification",
+      "question": "What exceptions and limits affect mirroring?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "rivera",
+      "start": 2731,
+      "end": 2731,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2743,
+      "end": 2743,
+      "tokens": 92,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2825,
+      "end": 2825,
+      "tokens": 37,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2853,
+      "end": 2853,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 2855,
+      "end": 2855,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 294,
+      "end": 294,
+      "tokens": 50,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 1018,
+      "end": 1018,
+      "tokens": 46,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 296,
+      "end": 296,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 298,
+      "end": 298,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 300,
+      "end": 300,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 302,
+      "end": 302,
+      "tokens": 115,
+      "reason": "verification",
+      "question": "Scope of observational access",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "rivera",
+      "start": 304,
+      "end": 304,
+      "tokens": 115,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 306,
+      "end": 306,
+      "tokens": 161,
+      "reason": "verification",
+      "question": "Scope of observational access",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "rivera",
+      "start": 308,
+      "end": 308,
+      "tokens": 0,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 310,
+      "end": 310,
+      "tokens": 205,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "rivera",
+      "start": 312,
+      "end": 312,
+      "tokens": 205,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 14,
+      "end": 14,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 15,
+      "end": 15,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 18,
+      "end": 18,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 114,
+      "end": 114,
+      "tokens": 25,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 118,
+      "end": 118,
+      "tokens": 47,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 226,
+      "end": 226,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 228,
+      "end": 228,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 310,
+      "end": 310,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 330,
+      "end": 330,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 406,
+      "end": 406,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 408,
+      "end": 408,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1072,
+      "end": 1072,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1082,
+      "end": 1082,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1132,
+      "end": 1132,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1182,
+      "end": 1182,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1192,
+      "end": 1192,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1200,
+      "end": 1200,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 2594,
+      "end": 2594,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 3834,
+      "end": 3834,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 3842,
+      "end": 3842,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 4070,
+      "end": 4070,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5332,
+      "end": 5332,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5348,
+      "end": 5348,
+      "tokens": 57,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5202,
+      "end": 5202,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5204,
+      "end": 5204,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5264,
+      "end": 5264,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5292,
+      "end": 5292,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5304,
+      "end": 5304,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5372,
+      "end": 5372,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5920,
+      "end": 5920,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 4210,
+      "end": 4210,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 4280,
+      "end": 4280,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 4312,
+      "end": 4312,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 4374,
+      "end": 4374,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 4378,
+      "end": 4378,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 4390,
+      "end": 4390,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 4444,
+      "end": 4444,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5192,
+      "end": 5192,
+      "tokens": 58,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5270,
+      "end": 5270,
+      "tokens": 5,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5272,
+      "end": 5272,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5304,
+      "end": 5304,
+      "tokens": 80,
+      "reason": "verification",
+      "question": "How does the method work at this decision stage?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "vaughan",
+      "start": 5306,
+      "end": 5306,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 6046,
+      "end": 6046,
+      "tokens": 80,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1184,
+      "end": 1184,
+      "tokens": 7,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1186,
+      "end": 1186,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1188,
+      "end": 1188,
+      "tokens": 5,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1190,
+      "end": 1190,
+      "tokens": 18,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 6156,
+      "end": 6156,
+      "tokens": 3,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 6158,
+      "end": 6158,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 6160,
+      "end": 6160,
+      "tokens": 55,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 6222,
+      "end": 6222,
+      "tokens": 55,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 7525,
+      "end": 7525,
+      "tokens": 55,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1938,
+      "end": 1938,
+      "tokens": 53,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1950,
+      "end": 1950,
+      "tokens": 53,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 1962,
+      "end": 1962,
+      "tokens": 53,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "vaughan",
+      "start": 5906,
+      "end": 5906,
+      "tokens": 50,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 70,
+      "end": 70,
+      "tokens": 13,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 74,
+      "end": 74,
+      "tokens": 11,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 107,
+      "end": 107,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 121,
+      "end": 121,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 127,
+      "end": 127,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 139,
+      "end": 139,
+      "tokens": 6,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 141,
+      "end": 141,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 143,
+      "end": 143,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 151,
+      "end": 151,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 175,
+      "end": 175,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 193,
+      "end": 193,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 764,
+      "end": 764,
+      "tokens": 17,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 786,
+      "end": 786,
+      "tokens": 12,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1777,
+      "end": 1777,
+      "tokens": 75,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 718,
+      "end": 718,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 786,
+      "end": 786,
+      "tokens": 12,
+      "reason": "verification",
+      "question": "How does the method work at this decision stage?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "lamont",
+      "start": 794,
+      "end": 794,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 824,
+      "end": 824,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 836,
+      "end": 836,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 914,
+      "end": 914,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1069,
+      "end": 1069,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1071,
+      "end": 1071,
+      "tokens": 63,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1361,
+      "end": 1361,
+      "tokens": 61,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1363,
+      "end": 1363,
+      "tokens": 61,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1367,
+      "end": 1367,
+      "tokens": 61,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1418,
+      "end": 1418,
+      "tokens": 61,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1434,
+      "end": 1434,
+      "tokens": 61,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1646,
+      "end": 1646,
+      "tokens": 61,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 766,
+      "end": 766,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 786,
+      "end": 786,
+      "tokens": 12,
+      "reason": "verification",
+      "question": "How does the method work at this decision stage?",
+      "resolution": "Checked against adjacent context and companion evidence. See source-specific bounds in coverage-audit.md."
+    },
+    {
+      "source": "lamont",
+      "start": 818,
+      "end": 818,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 866,
+      "end": 866,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 872,
+      "end": 872,
+      "tokens": 82,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 129,
+      "end": 129,
+      "tokens": 95,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1565,
+      "end": 1565,
+      "tokens": 95,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1632,
+      "end": 1632,
+      "tokens": 4,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1644,
+      "end": 1644,
+      "tokens": 95,
+      "reason": "targeted evidence"
+    },
+    {
+      "source": "lamont",
+      "start": 1640,
+      "end": 1640,
+      "tokens": 40,
+      "reason": "targeted evidence"
+    }
+  ]
+}

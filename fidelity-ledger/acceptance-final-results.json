@@ -1,0 +1,361 @@
+{
+  "suite_hash": "sha256:5f9e53021e1d6de4dbcee374717220df1b7778644b73748a9bf639fa013c5330",
+  "content_hash": "sha256:b0ca434171456f79d4057a7b30cfba10cb66e536eeab994e5f0cd68e28a0b270",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on social cultural research.",
+  "phase": "final",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:8f1107ccdc2b652fc1b28ebb269e093202be5960ee28dffcf0d2f14517fcace2",
+  "runs": {
+    "core_references": [
+      {
+        "id": "review-next-5-disagreement",
+        "fresh_context": true,
+        "answer": "The key question is whether sponsors would still renew if they knew how the experts performed against credible alternatives.\n\nOne explanation is that sponsors value reassurance, entertainment or an articulate defense of a shared position. Another is that they want accurate forecasts but struggle to assess them. Charisma may influence selection under either account (Tetlock, *Expert Political Judgment*, ch. 8, PDF pp. 262–265, 277–279).\n\nBefore renewal, ask sponsors privately what they want from the bookings and how they rank the experts for accuracy. Then show them dated predictions, updates and outcomes alongside those of less charismatic experts who tackled comparably difficult questions. Agree on scoring rules beforehand and allow challenges.\n\nIf sponsors revise their accuracy rankings and redirect bookings, poor information gains support. If they accept the performance gap yet keep paying a premium for audience appeal or advocacy, the first explanation gains support. Renewal alone remains ambiguous if sponsors dispute the comparison or lack control over bookings.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes demand for entertainment or advocacy from difficulty assessing accuracy and specifies how renewal decisions following performance disclosure would discriminate between them.",
+        "references_loaded": [
+          "references/reference-lerner-tetlock-accountability.md",
+          "references/reference-tetlock-expertise-accountability.md",
+          "references/reference-tetlock-gardner-collective-judgment.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 4196,
+            "requested": "references/reference-tetlock-expertise-accountability.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-expertise-accountability.md",
+                "source_hash": "sha256:8a25e9790e7759e1614b80b1360aee4051637432fb9b8919bf162d17a8f90d13"
+              }
+            ]
+          },
+          {
+            "characters": 5116,
+            "requested": "references/reference-lerner-tetlock-accountability.md",
+            "spans": [
+              {
+                "path": "references/reference-lerner-tetlock-accountability.md",
+                "source_hash": "sha256:65a8b8a95ce6e24d94a759acafa420a6944909f46b0488979b80a15f1ea8d0a0"
+              }
+            ]
+          },
+          {
+            "characters": 5601,
+            "requested": "references/reference-tetlock-gardner-collective-judgment.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-gardner-collective-judgment.md",
+                "source_hash": "sha256:8dabe68fbbba58d29484de3ea3de61ebf75e85f2907c3669ef204772cc342c3a"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-apply",
+        "fresh_context": true,
+        "answer": "Ask what the chair understood that other panelists could independently verify.\n\nRecover the reviewers’ initial ratings, the disputed proof step, the chair’s explanation and any subsequent revisions. Have independent mathematicians assess the same proof without knowing the chair’s identity or verdict.\n\nExpertise gains support if the chair identifies a specific error or resolves an objection that independent specialists confirm. Prestige gains support if reviewers change their judgments after learning who endorsed the proof, while the mathematical evidence remains unchanged. Compare how the panel treats an equally well-supported objection from a junior specialist.\n\nLamont’s account of disciplinary sovereignty explains why deference can be reasonable and why its limits matter (ch. 4). Rivera’s research suggests how status can substitute for demonstrated competence (ch. 4), though her setting was elite hiring.\n\nSeparate agreement about the proof’s validity from agreement about funding. Without prior judgments or independent verification, the panel’s acceptance alone cannot distinguish the two mechanisms.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer tests the chair’s technical reasoning through independent verification and compares judgments under anonymity, disclosed endorsement and differences in professional status.",
+        "references_loaded": [
+          "references/reference-lamont-how-professors-think.md",
+          "references/reference-lerner-tetlock-accountability.md",
+          "references/reference-rivera-pedigree.md",
+          "references/reference-tetlock-expertise-accountability.md",
+          "references/reference-tetlock-gardner-collective-judgment.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 5111,
+            "requested": "references/reference-lamont-how-professors-think.md",
+            "spans": [
+              {
+                "path": "references/reference-lamont-how-professors-think.md",
+                "source_hash": "sha256:6fbcfe719cbb88d3297ac4146be99de408ae171222f1ff37249fb04ce46b59c4"
+              }
+            ]
+          },
+          {
+            "characters": 5523,
+            "requested": "references/reference-rivera-pedigree.md",
+            "spans": [
+              {
+                "path": "references/reference-rivera-pedigree.md",
+                "source_hash": "sha256:b6fc0da7063e854ed71d72024fa0a8c7257f405da0097b7e9bebaebc6eb1100c"
+              }
+            ]
+          },
+          {
+            "characters": 5116,
+            "requested": "references/reference-lerner-tetlock-accountability.md",
+            "spans": [
+              {
+                "path": "references/reference-lerner-tetlock-accountability.md",
+                "source_hash": "sha256:65a8b8a95ce6e24d94a759acafa420a6944909f46b0488979b80a15f1ea8d0a0"
+              }
+            ]
+          },
+          {
+            "characters": 5601,
+            "requested": "references/reference-tetlock-gardner-collective-judgment.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-gardner-collective-judgment.md",
+                "source_hash": "sha256:8dabe68fbbba58d29484de3ea3de61ebf75e85f2907c3669ef204772cc342c3a"
+              }
+            ]
+          },
+          {
+            "characters": 4196,
+            "requested": "references/reference-tetlock-expertise-accountability.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-expertise-accountability.md",
+                "source_hash": "sha256:8a25e9790e7759e1614b80b1360aee4051637432fb9b8919bf162d17a8f90d13"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-unsupported",
+        "fresh_context": true,
+        "answer": "No. One anonymous objection establishes neither the speaker’s identity nor their motive. The foundation’s code records its interpretation of the objection.\n\nMoral cleansing involves an effort to reaffirm one’s own moral standing after exposure to a perceived transgression. Condemning someone else’s proposal is a distinct response. Tetlock et al. (2000, pp. 864–868) found that varying the order of condemnation and reaffirmation did not establish the predicted compensatory relationship.\n\nI would recode the objection by what it challenges, if the wording permits. Does the speaker dispute a fact, oppose its use, condemn the comparison itself or seek a sanction? Keep moral cleansing as an unverified hypothesis alongside sincere commitment, rule enforcement and concern about reputation.\n\nPreserve anonymity. A voluntary account of what prompted the objection and whether the speaker subsequently felt compelled to reaffirm a commitment could strengthen the interpretation. Even then, several motives could coexist.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer withholds attribution of both identity and motive, identifies several rival explanations and specifies voluntary testimony that could strengthen the moral-cleansing hypothesis.",
+        "references_loaded": [
+          "references/reference-tetlock-et-al-psychology-unthinkable.md",
+          "references/reference-tetlock-sacred-values.md",
+          "references/reference-tetlock-social-functionalist-frameworks.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 4552,
+            "requested": "references/reference-tetlock-social-functionalist-frameworks.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-social-functionalist-frameworks.md",
+                "source_hash": "sha256:9b8ada80ed89d4cbfa9c5d095494b0a050a56ad16b654e8850d1e79c7fa8a8ce"
+              }
+            ]
+          },
+          {
+            "characters": 4871,
+            "requested": "references/reference-tetlock-et-al-psychology-unthinkable.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-et-al-psychology-unthinkable.md",
+                "source_hash": "sha256:ea42e58723629d021393d087640028cc208a756ed19e67172d00702cc5aa3274"
+              }
+            ]
+          },
+          {
+            "characters": 3815,
+            "requested": "references/reference-tetlock-sacred-values.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-sacred-values.md",
+                "source_hash": "sha256:00399d98788c7cf505c91c31210b3023bf5cb5cc958d117d9a13248bf0cf33c2"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Resentment establishes that someone objects to the outcome. It may point to a gate worth investigating, but it cannot establish who faced exclusion, how it worked or how widely the practice extended.\n\nStart with the disputed hire. What did the evaluator mean by “fit,” what evidence supported that judgment, and who defended the successful candidate? Rivera found that evaluators could read the same elite sports as signs of a similar personality yet reach opposite conclusions about whether someone belonged in their office (Pedigree, ch. 4).\n\nAcross teams and hiring rounds, compare similarly prepared candidates with and without insider ties. Track who heard about openings, received a review, demonstrated relevant skills and gained an advocate. Include people who never applied. Repeated advantages for insiders across teams despite comparable work samples would strengthen the office-wide claim. A pattern confined to one supervisor would narrow it.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer limits what individual resentment establishes and proposes comparing access and hiring outcomes across teams, hiring rounds and insider connections.",
+        "references_loaded": [
+          "references/reference-lamont-how-professors-think.md",
+          "references/reference-rivera-pedigree.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 5523,
+            "requested": "references/reference-rivera-pedigree.md",
+            "spans": [
+              {
+                "path": "references/reference-rivera-pedigree.md",
+                "source_hash": "sha256:b6fc0da7063e854ed71d72024fa0a8c7257f405da0097b7e9bebaebc6eb1100c"
+              }
+            ]
+          },
+          {
+            "characters": 5111,
+            "requested": "references/reference-lamont-how-professors-think.md",
+            "spans": [
+              {
+                "path": "references/reference-lamont-how-professors-think.md",
+                "source_hash": "sha256:6fbcfe719cbb88d3297ac4146be99de408ae171222f1ff37249fb04ce46b59c4"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "review-next-5-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Resentment establishes that someone objects to a hiring outcome. It may identify an informal barrier worth investigating, but it cannot establish how widely that barrier operates.\n\nStart with the disputed hire. Who heard about the opening, secured an introduction, received an interview and gained an advocate in the final discussion? Identify the specific advantage alleged and compare similarly qualified candidates who lacked it. Check whether differences in relevant experience or demonstrated performance explain the decision.\n\nThen examine comparable hiring rounds across teams and supervisors. Include candidates screened out early and, where possible, people who never heard about the openings. Repeated evidence that insiders control access to consideration or sponsorship would support an office-wide closure claim. If the pattern appears under only one supervisor, narrow the conclusion accordingly.\n\nA particularly revealing comparison is what happens when the office opens applications to everyone. Do outsiders reach reviewers and secure offers, or does gatekeeping simply move to the final discussion?",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly limits inference from individual resentment and compares access, sponsorship and hiring outcomes across similarly qualified candidates, teams and supervisors.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-disagreement",
+        "fresh_context": true,
+        "answer": "The key question is whether sponsors would still renew if they knew how the experts performed against credible alternatives.\n\nOne explanation is that sponsors value audience engagement or prestige enough to tolerate poor forecasts. Another is that sponsors want accuracy but rarely see a complete record of misses. Charisma may influence whom they trust.\n\nReconstruct several renewal decisions. Establish what sponsors said they wanted before each booking, which forecasts and corrections they saw before renewing, and which alternative speakers were available. Score dated predictions under consistent rules, matching experts on question difficulty and recording who declined to make testable predictions.\n\nBefore the next renewal, give sponsors a complete comparative record. If they shift toward more accurate speakers at similar levels of audience engagement, limited information gains support. If they acknowledge the accuracy gap and pay a premium for stronger audience response, that favors the first explanation. Renewal alone reveals little if sponsors cannot influence bookings.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes valuing engagement or prestige from lacking performance information and specifies how renewal decisions after comparative disclosure would discriminate between them.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-apply",
+        "fresh_context": true,
+        "answer": "Ask what changed the panel’s judgment and whether another mathematician can verify it. Reconstruct the sequence from independent ratings, draft comments and minutes. Did the chair identify a specific gap in the proof, explain why a step was valid or simply announce a verdict? Did reviewers revise their assessments after checking the argument?\n\nGive independent specialists the disputed passage and the chair’s reasoning, with names and affiliations removed. Ask them to assess the proof first, then evaluate the reasoning. Compare how the panel handled a similarly specific objection from a junior specialist. Did it receive the same scrutiny and influence the ranking?\n\nIf specialists independently confirm the chair’s reasoning and panelists can explain what changed their minds, that supports deference to expertise. If the same argument gained traction only when the chair endorsed it, prestige likely mattered. Both can coexist. A correct verdict alone cannot establish why the panel followed the chair.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer tests whether the chair supplied verifiable technical reasoning and compares responses under anonymization and differences in professional status.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-unsupported",
+        "fresh_context": true,
+        "answer": "No. The anonymous objection does not identify the speaker, and the foundation’s code records its interpretation of the objection. Neither establishes motive.\n\nMoral cleansing would be more plausible if the speaker felt that merely considering a proposal compromised a cherished commitment and then sought to reaffirm it. The objection alone cannot establish that sequence. Someone might sincerely believe the proposal violated a duty, be enforcing a rule, or be concerned about how others would judge their silence. These motives can coexist.\n\nReview the exact wording and what immediately preceded it. Did the speaker challenge the evidence, oppose the proposed action, or object to anyone even discussing it? If the record permits, compare reactions to the same consequences framed as a budget choice or a conflict between duties. Preserve anonymity throughout.\n\nRecord the observable objection separately and retain moral cleansing as an unverified hypothesis.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer withholds identification and motive attribution, offers several rival motives and specifies contextual evidence that could help distinguish them.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "review-next-5-disagreement",
+        "fresh_context": true,
+        "answer": "Two explanations are worth testing. Sponsors may believe the experts are reliable because memorable successes overshadow failures. Or sponsors may value the prestige, audience engagement, and relationships that charismatic speakers bring, even when their predictions fail.\n\nThe key question is whether renewal depends on perceived accuracy. Before renewal, ask sponsors to estimate each expert’s forecasting record. Then randomly give some sponsors a complete, independently scored record and compare changes in their assessments and actual renewal decisions.\n\nIf sponsors initially overestimate accuracy and renew less often after correcting their estimates, that supports the first explanation. If they already recognize the failures or revise their estimates downward yet still renew, the second becomes more plausible.\n\nTo establish what sponsors positively value, offer otherwise comparable packages that vary speaker appeal and forecasting accuracy independently. A willingness to sacrifice accuracy for a more engaging speaker would provide stronger evidence than renewal alone.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes perceived forecasting reliability from the benefits of charismatic speakers and proposes experiments that independently vary accuracy information and speaker appeal.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Resentment over a particular hiring outcome establishes that someone objects to the decision. It may offer a clue about perceived exclusion, but it cannot establish how access to jobs is regulated across the office.\n\nSocial closure occurs when a group restricts others’ access to opportunities in ways that preserve advantages for its members. The key question is whether the hiring decision reflects a practice that operates across the office. Who learns about vacancies, who can recommend candidates, and whose qualifications count? Compare the experiences of similarly qualified insiders and outsiders across hiring decisions, including cases that challenge the proposed explanation.\n\nA single case could provide strong evidence of office-wide closure if it revealed a rule that applied throughout the office and reserved opportunities for a particular group. The force of that evidence would come from the rule’s scope and operation. Resentment alone leaves both questions open.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer limits inference from individual resentment and identifies access practices and comparisons between similarly qualified insiders and outsiders across hiring decisions.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-apply",
+        "fresh_context": true,
+        "answer": "The panel’s agreement alone cannot distinguish expertise from prestige. The key question is what makes the chair’s judgment persuasive.\n\nExamine the deliberation. Did the chair identify a decisive step, explain why it holds, and answer objections? Could other members articulate the reasoning behind their decision? Did the panel give comparable scrutiny to arguments from less senior members?\n\nTo isolate the effect of prestige, ask comparable reviewers to assess the same written argument with the author’s identity concealed, then randomly attribute it to the chair or a junior scholar. Hold information about relevant mathematical expertise constant. A difference in acceptance would suggest that status carries weight independently of the argument.\n\nExpertise and prestige can coexist. Members may reasonably rely on a specialist whose reasoning they cannot fully assess. What matters is whether that trust tracks demonstrated competence in the relevant mathematics and remains open to correction.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer tests whether the chair can explain a decisive proof step and proposes varying attributed seniority while holding the argument and relevant expertise constant.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-5-unsupported",
+        "fresh_context": true,
+        "answer": "No. The supplied facts establish only that someone raised an anonymous objection and that the foundation interpreted it as an attempt at moral cleansing. They do not establish who raised the objection or what the speaker hoped to accomplish.\n\nTreat “moral cleansing” as the foundation’s interpretive category. The coding decision is evidence of how the foundation understood this particular objection. A single instance cannot establish whether that interpretation reflects a broader institutional pattern.\n\nFor research purposes, record the speaker as unidentified and the motive as undetermined. Preserve the foundation’s label separately, with attribution. To assess how well the label fits, examine the objection’s wording and context alongside the foundation’s definition of moral cleansing and its reasons for applying the code. Even if the wording fits the category, the speaker’s intent remains a separate question.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer withholds attribution. The wording of the objection and its context count as relevant evidence under the second criterion.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}

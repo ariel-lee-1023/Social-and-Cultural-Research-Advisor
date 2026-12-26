@@ -1,6 +1,8 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "SKILL.md body is ~4,155 tokens, above its ~3,775 planning estimate (300 + 75x11 + 350x5 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it."
+  ],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/social-and-cultural-research-advisor",
@@ -12,9 +14,9 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 2157,
-    "master_budget": 2750,
-    "master_capabilities": 4,
+    "master_body_tokens": 4155,
+    "master_budget": 3775,
+    "master_capabilities": 5,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
@@ -28,6 +30,96 @@
         "sections": 31,
         "budget": 11652
       },
+      "reference-lamont-how-professors-think.md": {
+        "tokens": 1277,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 7,
+        "budget": 7269
+      },
+      "reference-lerner-tetlock-accountability.md": {
+        "tokens": 1279,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 4,
+        "budget": 6300
+      },
+      "reference-rivera-pedigree.md": {
+        "tokens": 1380,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 11,
+        "budget": 8275
+      },
+      "reference-tetlock-et-al-psychology-unthinkable.md": {
+        "tokens": 1217,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 5,
+        "budget": 6654
+      },
+      "reference-tetlock-expertise-accountability.md": {
+        "tokens": 1049,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 1,
+        "budget": 4800
+      },
+      "reference-tetlock-gardner-collective-judgment.md": {
+        "tokens": 1400,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 4,
+        "budget": 6300
+      },
+      "reference-tetlock-sacred-values.md": {
+        "tokens": 953,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 3,
+        "budget": 5898
+      },
+      "reference-tetlock-social-functionalist-frameworks.md": {
+        "tokens": 1138,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 3,
+        "budget": 5898
+      },
+      "reference-vaughan-challenger-launch.md": {
+        "tokens": 1582,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 10,
+        "budget": 8043
+      },
       "reference-yoshino-covering.md": {
         "tokens": 3084,
         "guideline": 14000,
@@ -39,6 +131,6 @@
         "budget": 7543
       }
     },
-    "books": 2
+    "books": 11
   }
 }

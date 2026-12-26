@@ -1,0 +1,179 @@
+{
+  "sources": [
+    {
+      "id": "acct",
+      "title": "Accounting for the Effects of Accountability — Jennifer S. Lerner and Philip E. Tetlock",
+      "edition": "Psychological Bulletin 125(2), 1999, pp. 255–275",
+      "reference": "references/reference-lerner-tetlock-accountability.md",
+      "original_format": "PDF",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "acct"
+      ],
+      "reference_sha256": "65a8b8a95ce6e24d94a759acafa420a6944909f46b0488979b80a15f1ea8d0a0",
+      "tokens": 1279,
+      "lines": 3079,
+      "raw_sha256": "6df82a02ef30afbaf54c665c9d1a78d522ff264a94130734e3f587bb7f197acd",
+      "original_sha256": "c699456965e512a36723005cc95748b4577c55f99779253ea631a7216e5548f0"
+    },
+    {
+      "id": "epj",
+      "title": "Expert Political Judgment: How Good Is It? How Can We Know? — Philip E. Tetlock",
+      "edition": "Princeton, 2005 with 2017 preface, chapter 8 only, printed pp. 216–238",
+      "reference": "references/reference-tetlock-expertise-accountability.md",
+      "original_format": "PDF",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "epj"
+      ],
+      "reference_sha256": "8a25e9790e7759e1614b80b1360aee4051637432fb9b8919bf162d17a8f90d13",
+      "tokens": 1049,
+      "lines": 1122,
+      "raw_sha256": "5682f414e11d94eec1df81f15965b77f25c04878faaa2692c1a4550cfb7d9415",
+      "original_sha256": "cc23cf0e6a4203150ba8ade84043accab95725c83a4e3bbfd42f1ca7fd8758a6"
+    },
+    {
+      "id": "teams",
+      "title": "Superforecasting: The Art and Science of Prediction — Philip E. Tetlock and Dan Gardner",
+      "edition": "Crown, 2015, chapters 3, 4, 9 and 12 only",
+      "reference": "references/reference-tetlock-gardner-collective-judgment.md",
+      "original_format": "EPUB",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "teams",
+        "score",
+        "intel",
+        "public"
+      ],
+      "reference_sha256": "8dabe68fbbba58d29484de3ea3de61ebf75e85f2907c3669ef204772cc342c3a",
+      "tokens": 1400,
+      "lines": 708,
+      "raw_sha256": "64190f32604a62537e79b77a7454d7264c42151aac9416b0e409ec768d689a7b",
+      "original_sha256": "15af4e0b92d59266e465637093a638edb185f9608eeae51180267de6b70e812e",
+      "parts": [
+        {
+          "id": "teams",
+          "raw_sha256": "25a2bba1dc4af0be60944667c4d2d63d283b263b54215bba00570df8dcf34225"
+        },
+        {
+          "id": "score",
+          "raw_sha256": "85295de6f6b18567ad3e69c5058d482eb496c78ab466cab8fc9b54226d8b39ba"
+        },
+        {
+          "id": "intel",
+          "raw_sha256": "b7112ff010c5f86605317a1712379b6d8a18a9d3298b03b0dd4a35915a6e4ba1"
+        },
+        {
+          "id": "public",
+          "raw_sha256": "8d5739152326a8adb28c5519f19f209384f21f5cfbbc427c905aa87691377bfd"
+        }
+      ]
+    },
+    {
+      "id": "func",
+      "title": "Social Functionalist Frameworks for Judgment and Choice: Intuitive Politicians, Theologians, and Prosecutors — Philip E. Tetlock",
+      "edition": "Psychological Review 109(3), 2002, pp. 451–471",
+      "reference": "references/reference-tetlock-social-functionalist-frameworks.md",
+      "original_format": "PDF",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "func"
+      ],
+      "reference_sha256": "9b8ada80ed89d4cbfa9c5d095494b0a050a56ad16b654e8850d1e79c7fa8a8ce",
+      "tokens": 1138,
+      "lines": 2913,
+      "raw_sha256": "e823a20fc1e23de748f799d935dec6ac729d95762d0cef2d5c8408fc9c0bad9c",
+      "original_sha256": "468484b21ac70ae5c59b4864e2c19479452098aa273d16072f6761b898295732"
+    },
+    {
+      "id": "psych",
+      "title": "The Psychology of the Unthinkable: Taboo Trade-Offs, Forbidden Base Rates, and Heretical Counterfactuals — Philip E. Tetlock, Orie V. Kristel, S. Beth Elson, Melanie C. Green and Jennifer S. Lerner",
+      "edition": "Journal of Personality and Social Psychology 78(5), 2000, pp. 853–870",
+      "reference": "references/reference-tetlock-et-al-psychology-unthinkable.md",
+      "original_format": "PDF",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "psych"
+      ],
+      "reference_sha256": "ea42e58723629d021393d087640028cc208a756ed19e67172d00702cc5aa3274",
+      "tokens": 1217,
+      "lines": 2433,
+      "raw_sha256": "a874b70106b7547626759f4fcf619fd3e44b5cef13864ecb445e9bbc93bfb727",
+      "original_sha256": "42a5db3a00682c76ec405d872923972c0b950e8215a4fed4bdead6504a300281"
+    },
+    {
+      "id": "taboo",
+      "title": "Thinking the Unthinkable: Sacred Values and Taboo Cognitions — Philip E. Tetlock",
+      "edition": "Trends in Cognitive Sciences 7(7), July 2003, pp. 320–324",
+      "reference": "references/reference-tetlock-sacred-values.md",
+      "original_format": "PDF",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "taboo"
+      ],
+      "reference_sha256": "00399d98788c7cf505c91c31210b3023bf5cb5cc958d117d9a13248bf0cf33c2",
+      "tokens": 953,
+      "lines": 682,
+      "raw_sha256": "cdd51b5b1cb1aebb62a3b4ec6cd1bd7c76d632cd2a8ba7e7a7bc00ab2c87131a",
+      "original_sha256": "5cf194f016554c169fe4df01315f26eef3450adcb71dd156992e08c56358b49a"
+    },
+    {
+      "id": "rivera",
+      "title": "Pedigree: How Elite Students Get Elite Jobs — Lauren A. Rivera",
+      "edition": "Princeton University Press, 2015",
+      "reference": "references/reference-rivera-pedigree.md",
+      "original_format": "PDF",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "rivera"
+      ],
+      "reference_sha256": "b6fc0da7063e854ed71d72024fa0a8c7257f405da0097b7e9bebaebc6eb1100c",
+      "tokens": 1380,
+      "lines": 4313,
+      "raw_sha256": "74f1677ebd339587ac84a9ceb039bd8b3c97959cf0aae3f2ff8cd33b21cb3af5",
+      "original_sha256": "9acd41a01cb9f2cea7b1d54e4056169823a0b39810a4967fd5740949f62d2c63"
+    },
+    {
+      "id": "vaughan",
+      "title": "The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA — Diane Vaughan",
+      "edition": "University of Chicago Press, 1996, original edition, PDF positions count from the first scan",
+      "reference": "references/reference-vaughan-challenger-launch.md",
+      "original_format": "PDF",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "vaughan"
+      ],
+      "reference_sha256": "365be48e3c904b5c8f7846ca825e105fdc3f7ce0149206efa581a154f4220496",
+      "tokens": 1582,
+      "lines": 12375,
+      "raw_sha256": "50d9bc964e75928e45c5f90aa26aeccaab20a5c0855a9af017cf09f27224b7e6",
+      "original_sha256": "25216037a928312b716f8dbc7ac5236bc6bb24597c41bb06ada6d9129fe9b91c"
+    },
+    {
+      "id": "lamont",
+      "title": "How Professors Think: Inside the Curious World of Academic Judgment — Michèle Lamont",
+      "edition": "Harvard University Press, 2009, supplied text notes the 2010 paperback",
+      "reference": "references/reference-lamont-how-professors-think.md",
+      "original_format": "EPUB",
+      "language": "English",
+      "written_language": "English",
+      "reading_ids": [
+        "lamont"
+      ],
+      "reference_sha256": "6fbcfe719cbb88d3297ac4146be99de408ae171222f1ff37249fb04ce46b59c4",
+      "tokens": 1277,
+      "lines": 4218,
+      "raw_sha256": "89b4b66bf5152dca2d9dcfef4cd53fcd39527e48638a0c720333a56bb77009a2",
+      "original_sha256": "15fcd000d920a78d58dd1349c25823c153d4043c78d88423c532d0246a87e803"
+    }
+  ],
+  "note": "SHA-256 of English inputs and companion originals. Composite hashes use bytes concatenated in the listed order. The online reading text retains section headings, paragraphs, code and captions from the chapter bodies."
+}

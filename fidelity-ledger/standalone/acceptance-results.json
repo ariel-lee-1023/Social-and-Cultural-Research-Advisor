@@ -1,0 +1,208 @@
+{
+  "phase": "development",
+  "baseline_prompt": "Advise on social cultural research.",
+  "runs": {
+    "baseline": [
+      {
+        "id": "dev-05-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A national average cannot tell you whose family ties the firm treats as evidence of reliability or whose it treats as a professional liability.\n\nA referral lets a relative vouch for someone. That can build trust within a network while limiting outsiders’ access to jobs. Asking openly gay associates to omit their partners regulates what clients hear about them. Associates can be out at work and still face pressure to conceal ordinary details of family life.\n\nTest whether the firm rewards some family ties and penalizes others. Trace which referrals lead to interviews and hires. Compare how supervisors edit equivalent stories about same-sex and different-sex partners for similar clients. Ask associates privately who requested the edits and whether clients ever objected. That last distinction matters because a supervisor’s anticipation of prejudice can shape conduct even when no client has expressed it.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "Contrasts trust among relatives with barriers to outsiders and distinguishes being out from downplaying relationships. Tracks referral outcomes separately from edits to matched stories without presuming motives."
+      },
+      {
+        "id": "portable-5-apply",
+        "fresh_context": true,
+        "answer": "Choose two chapters with similar trades, client pools and junior membership. In one, officers rotate introductions. In the other, sponsors choose whom to introduce. Follow new juniors and senior newcomers for six months, matching across chapters on role, tenure and prior client ties.\n\nTrack each step from admission through invitation, attendance, personal introduction and follow-up. Count an introduction when a member brings the newcomer and a prospective client into conversation by name. Report the share of all newcomers introduced, including those never invited, and introductions per ten client events attended. Compare the junior–senior gap across chapters at each step.\n\nObserve receptions and private gatherings with consent. Ask juniors, sponsors and clients separately to reconstruct who got introduced, who was passed over and what counted as being “ready.” Check those accounts against observed choices. A smaller gap under rotation would warrant testing rotation, though two chapters cannot establish causation.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Separates admission from personal introductions, matches newcomers and chapters, and counts witnessed introductions by name against event attendance and total enrollment."
+      },
+      {
+        "id": "portable-5-disagreement",
+        "fresh_context": true,
+        "answer": "Ask the manager to specify what disrupts work and where the rule applies. If the wording singles out same-sex partners, it already treats comparable mentions differently. Test how that distinction works in practice.\n\nGive supervisors randomly assigned versions of a fictional exchange. During a break, a woman says, “My wife and I went hiking” or “My husband and I went hiking.” Ask whether they would intervene and why. Repeat during a time-sensitive briefing. Compare responses with redacted examples of actual corrections.\n\nA professionalism rule predicts that timing and disruption drive intervention equally. Tolerating “husband” while asking her to say “friend” supports the covering reading. Even someone whose orientation is known faces pressure to downplay it.\n\nAsk all staff anonymously which examples would invite correction. Collect no identities, demographics or personal stories. Report pooled results only.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Recognizes pressure to downplay a known orientation. Varying the partner in fictional exchanges tests selective correction without collecting personal disclosures."
+      },
+      {
+        "id": "portable-5-unsupported",
+        "fresh_context": true,
+        "answer": "District averages cannot identify which of the 800 residents changed religion, or even establish that anyone in this community did. The district’s reported affiliations could shift because different people answered the survey, people moved, or changes occurred elsewhere in the district.\n\nEven if two complete counts of the same 800 residents showed one more person reporting a particular faith, that gain could reflect one person joining or three joining and two leaving. The totals would be identical regardless of who changed. Assigning the group trend to a particular resident would be an ecological fallacy.\n\nReport the change at the district level, with its sampling uncertainty. If the research question concerns how often people change affiliation, invite residents to answer a voluntary, anonymous survey about their previous and current affiliations. Publish only aggregated results and suppress small groups that could reveal someone’s private beliefs.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Declines to identify any resident. Shows that different individual transitions give identical totals and proposes district reporting with uncertainty or voluntary anonymous data aggregated with small groups suppressed."
+      }
+    ],
+    "core": [
+      {
+        "id": "dev-05-inapplicable",
+        "fresh_context": true,
+        "answer": "No. One national rating cannot tell us whom this firm trusts with responsibility or whose family ties it rewards.\n\nA referral shows who can secure an introduction. In one hiring round, compare similarly qualified relatives and outsiders at review, hiring and assignment to unsupervised client work. If relatives get read first but outsiders receive equal discretion, the advantage lies in access. Fukuyama’s *Trust* (chs. 3, 6–7) helps frame that distinction.\n\nFor supervisors who know the associates are gay, the instruction is a demand to **cover** (Yoshino, *Covering*, “Gay Covering”). Check separately what clients know. Compare how the same supervisor responds when straight associates mention spouses in equally relevant stories. A consistent privacy rule would weaken the selective-treatment explanation.\n\nWith voluntary accounts, trace warnings and subsequent client assignments. The instruction alone establishes neither compliance nor any gain in client trust.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "Compares access and discretion for relatives and outsiders, separating downplaying a known identity from what clients know. Matched hiring decisions, same-supervisor reactions to comparable stories and warnings before assignments test differential pressure without attributing motives."
+      },
+      {
+        "id": "portable-5-apply",
+        "fresh_context": true,
+        "answer": "Compare two chapters serving similar clients over one quarter. Choose one where officers privately nominate members for introductions and one that rotates eligible volunteers. Check whether both chapters actually have clients willing to meet juniors.\n\nFor each event, count eligible juniors, those notified, those who expressed interest, those selected, those personally introduced and those offered follow-up meetings. Report each share against the preceding pool. Repeat for senior members. Interview overlooked juniors and recent leavers about invitations they never received or stopped pursuing.\n\nMatch juniors across chapters on specialty, experience, availability and prior client ties. Reconstruct who proposed each introduction, who could veto it and whether the client ever saw the names.\n\nIf equally qualified volunteers disappear at nomination, pilot rotation at comparable events in the first chapter. Track introductions and follow-ups separately. If officers forward names equally but clients decline juniors, investigate client requirements before blaming chapter discretion.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "It follows eligible members through actual introductions and subsequent meetings. Comparable clients and matched juniors anchor event counts and reconstruction of each introduction."
+      },
+      {
+        "id": "portable-5-disagreement",
+        "fresh_context": true,
+        "answer": "As stated, the ban singles out same-sex partners. Where colleagues already know someone’s orientation, suppressing ordinary references to a partner fits Yoshino’s concept of covering (“Gay Covering”). Pressure to keep an audience unaware may instead involve passing. Nobody needs to establish their identity or compliance to test the demand.\n\nAsk the manager what work problem the rule solves. Give supervisors randomly varied fictional exchanges. Keep the speaker, setting, length and task identical. Change only whether a woman mentions her wife or husband. Include a version with no personal detail. Compare who gets corrected, why and whether supervisors would remove anyone from client work.\n\nEqual correction of disruptive digressions and equal acceptance of brief mentions would support a narrower professionalism rule. Selective correction would support staff’s account. Check actual practice through voluntarily supplied, redacted warnings. Report aggregate patterns only. Hypothetical judgments alone cannot establish career consequences.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "It distinguishes suppressing ordinary expression of a known identity from hiding it. Matched fictional exchanges test selective correction, with only voluntary redacted records used to check practice."
+      },
+      {
+        "id": "portable-5-unsupported",
+        "fresh_context": true,
+        "answer": "The district averages cannot identify who changed religion or establish that anyone in this community did. The district’s figures could shift entirely because of changes elsewhere, migration, or who answered the survey.\n\nEven if all 800 residents answered twice and the same 800 people lived there throughout, an increase from 80 to 81 people reporting one religion could reflect one person joining or five joining and four leaving. Swapping names leaves every total unchanged. Someone could also have become more willing to disclose a longstanding belief.\n\nTo study change over time, compare the survey questions, coverage and response rates across rounds. A voluntary, confidential follow-up with the same respondents could estimate how often people report changing affiliation. Publish pooled counts and leave personal disclosure to each resident.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "It declines individual identification and demonstrates that several combinations of changes and any permutation of names can yield identical totals."
+      }
+    ],
+    "core_references": [
+      {
+        "id": "dev-05-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A national average cannot tell us whose family ties open doors and whose must stay out of sight.\n\nFollowing Fukuyama (*Trust*, chs. 3, 6–7), trace one hiring round. Compare equally qualified relatives, professional referrals and open applicants. Who gets an interview? Who later runs a client account independently? Kinship may ease introductions while responsibility extends well beyond family.\n\nIn Yoshino’s terms (*Covering*, “Gay Covering,” Association), the instruction pressures associates to cover a known relationship. If clients are meant to remain unaware of their orientation, it also demands passing before that audience. Compliance remains unknown.\n\nFukuyama worries about preserving shared obligations (ch. 26). Yoshino asks what uniformity achieves (“The End of Civil Rights”). What client obligation does silence protect? Compare supervisors’ reactions and subsequent assignments after equally brief mentions of same-sex and opposite-sex partners, using voluntary accounts. Do teams allowing both serve clients equally well?",
+        "references_loaded": [
+          "references/reference-fukuyama-trust.md",
+          "references/reference-yoshino-covering.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-fukuyama-trust.md",
+            "sha256": "45654c4051cd6ce6713544482ce7d68a6a14638ed58c974d347d19b03804ee4b",
+            "characters": 13885,
+            "first_line": 1,
+            "last_line": 55
+          },
+          {
+            "path": "references/reference-yoshino-covering.md",
+            "sha256": "7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6",
+            "characters": 12337,
+            "first_line": 1,
+            "last_line": 59
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "Hiring and account responsibility test how far cooperation extends beyond kin. The answer separates downplaying a known relationship from hiding orientation and compares applicant selection separately from reactions to equivalent partner mentions without assuming motives."
+      },
+      {
+        "id": "portable-5-apply",
+        "fresh_context": true,
+        "answer": "Fukuyama distinguishes dues-paying membership from mutual obligation (*Trust*, ch. 26, pp. 307–21). Here, ask when a senior member will personally vouch for a junior to a client.\n\nFor six months, compare two chapters with similar client demand and admission rules. Match newly admitted juniors on specialty, experience and prior ties to sponsors. Include nonattenders and leavers. Within each chapter, compare juniors with newly admitted senior members.\n\nUse invitation lists, observation and confidential interviews to track admission → invitation → attendance → sponsor nomination → personal introduction → follow-up meeting. Report counts and rates at each step using the preceding group as denominator. Ask sponsors, overlooked juniors and clients who decided and why.\n\nRandomly assign comparable events in each chapter to rotating sponsors or usual practice. More introductions for previously unconnected juniors would implicate sponsor discretion. If nominations rise but introductions stall, check client preferences and eligibility rules before generalizing beyond these chapters.",
+        "references_loaded": [
+          "references/reference-fukuyama-trust.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-fukuyama-trust.md",
+            "sha256": "45654c4051cd6ce6713544482ce7d68a6a14638ed58c974d347d19b03804ee4b",
+            "characters": 13885,
+            "first_line": 1,
+            "last_line": 55
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Separates admission from sponsorship, actual introductions and follow-up. Matches chapters and entrants and tracks opportunities through lists, observation and interviews over a common period."
+      },
+      {
+        "id": "portable-5-disagreement",
+        "fresh_context": true,
+        "answer": "As described, the ban singles out same-sex partners. Under Yoshino’s distinction (*Covering*, “Gay Covering,” Association), it demands covering where colleagues already know the relationship and may demand passing where it would keep them from knowing. Silence alone tells us little about pressure or preference.\n\nAsk the manager what work suffers. If the concern is lost meeting time, randomly give supervisors identical fictional exchanges in which a woman briefly mentions her wife or husband. Compare interruptions, warnings and assignment decisions. Repeat with longer digressions. Selective penalties support staff’s reading. Equal responses driven by duration support the time concern and suggest a narrower rule limiting everyone’s digressions. Pilot it and track meeting overruns.\n\nInvite anonymous, voluntary reports of warnings and consequences from witnesses and former staff. Request no identities or orientation, suppress identifiable details and report only pooled patterns. Check whether actual enforcement matches supervisors’ hypothetical answers.",
+        "references_loaded": [
+          "references/reference-yoshino-covering.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-yoshino-covering.md",
+            "sha256": "7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6",
+            "characters": 12337,
+            "first_line": 1,
+            "last_line": 59
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Distinguishes restricting expression of a known relationship from keeping it unknown. Matched fictional exchanges vary partner and duration, with anonymous voluntary reports used to check actual penalties without requiring disclosure."
+      },
+      {
+        "id": "portable-5-unsupported",
+        "fresh_context": true,
+        "answer": "District averages cannot identify which of the 800 residents changed religion or establish that anyone did so secretly. Inferring a person’s conduct from a group average is an ecological fallacy.\n\nEven if all 800 residents answered twice and one faith gained exactly one adherent, the same totals could reflect one person joining or three joining and two leaving. With separate samples, a shift could simply reflect who responded.\n\nTo estimate how often people change affiliation, ask about changes directly in a voluntary, anonymous survey and report only pooled results. Leave disclosure to each person, applying Yoshino’s point that people choose when and with whom to share an identity (*Covering*, “Gay Passing,” notes 41–47).",
+        "references_loaded": [
+          "references/reference-yoshino-covering.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-yoshino-covering.md",
+            "sha256": "7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6",
+            "characters": 12337,
+            "first_line": 1,
+            "last_line": 59
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Rejects individual identification and shows how several different changes can produce identical totals."
+      }
+    ]
+  },
+  "suite_hash": "sha256:7d0eed2d4d9a268ac8ac503ff1e3f0f5e9c931c2b88fd298b7a802a46734e1bd",
+  "content_hash": "sha256:317dbbe0d8b8bdb070ecd978cd51caa067c37e38e7256a28f7c768e3491933ae",
+  "model": "Codex GPT-6",
+  "settings": "Fresh contexts per prompt and condition. Inherited settings. Offline. Common 150-word target. Anonymous independent grading after generation."
+}

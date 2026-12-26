@@ -1,0 +1,98 @@
+{
+  "acct": {
+    "unique_lines": 124,
+    "repeated_lines": 1,
+    "input_tokens": 1862,
+    "unresolved": [],
+    "coverage_fraction": 0.04027281584930172,
+    "budget_alert": false
+  },
+  "teams": {
+    "unique_lines": 17,
+    "repeated_lines": 1,
+    "input_tokens": 1373,
+    "unresolved": [],
+    "coverage_fraction": 0.125,
+    "budget_alert": false
+  },
+  "epj": {
+    "unique_lines": 76,
+    "repeated_lines": 1,
+    "input_tokens": 1240,
+    "unresolved": [],
+    "coverage_fraction": 0.0677361853832442,
+    "budget_alert": false
+  },
+  "score": {
+    "unique_lines": 10,
+    "repeated_lines": 0,
+    "input_tokens": 607,
+    "unresolved": [],
+    "coverage_fraction": 0.04065040650406504,
+    "budget_alert": false
+  },
+  "intel": {
+    "unique_lines": 14,
+    "repeated_lines": 2,
+    "input_tokens": 1557,
+    "unresolved": [],
+    "coverage_fraction": 0.08284023668639054,
+    "budget_alert": false
+  },
+  "public": {
+    "unique_lines": 20,
+    "repeated_lines": 0,
+    "input_tokens": 1169,
+    "unresolved": [],
+    "coverage_fraction": 0.12738853503184713,
+    "budget_alert": false
+  },
+  "func": {
+    "unique_lines": 76,
+    "repeated_lines": 2,
+    "input_tokens": 1087,
+    "unresolved": [],
+    "coverage_fraction": 0.026089941640920013,
+    "budget_alert": false
+  },
+  "psych": {
+    "unique_lines": 95,
+    "repeated_lines": 1,
+    "input_tokens": 1270,
+    "unresolved": [],
+    "coverage_fraction": 0.03904644471845458,
+    "budget_alert": false
+  },
+  "taboo": {
+    "unique_lines": 104,
+    "repeated_lines": 0,
+    "input_tokens": 1232,
+    "unresolved": [],
+    "coverage_fraction": 0.15249266862170088,
+    "budget_alert": false
+  },
+  "rivera": {
+    "unique_lines": 44,
+    "repeated_lines": 3,
+    "input_tokens": 2785,
+    "unresolved": [],
+    "coverage_fraction": 0.010201715743102248,
+    "budget_alert": false
+  },
+  "vaughan": {
+    "unique_lines": 55,
+    "repeated_lines": 1,
+    "input_tokens": 2729,
+    "unresolved": [],
+    "coverage_fraction": 0.0044444444444444444,
+    "budget_alert": false
+  },
+  "lamont": {
+    "unique_lines": 36,
+    "repeated_lines": 2,
+    "input_tokens": 2153,
+    "unresolved": [],
+    "coverage_fraction": 0.008534850640113799,
+    "budget_alert": false
+  }
+}

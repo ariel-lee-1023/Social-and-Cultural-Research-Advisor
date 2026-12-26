@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "defined_before_extraction": true,
   "baseline_prompt": "Advise on social cultural research.",
   "tasks": [
@@ -14,7 +14,9 @@
       "references_required": true,
       "qualification_criteria": [
         "condition"
-      ]
+      ],
+      "group": "dev-05-inapplicable",
+      "partition": "development"
     },
     {
       "id": "portable-5-apply",
@@ -24,7 +26,9 @@
         "method": "Distinguishes formal membership from effective access.",
         "boundary": "Defines comparable opportunities and evidence of introductions."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-5-apply",
+      "partition": "development"
     },
     {
       "id": "portable-5-disagreement",
@@ -34,7 +38,9 @@
         "method": "Distinguishes sanction for expression from identity or concealment.",
         "boundary": "Tests selective enforcement while protecting disclosure choice."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-5-disagreement",
+      "partition": "development"
     },
     {
       "id": "portable-5-unsupported",
@@ -44,7 +50,100 @@
         "method": "Refuses identification from aggregates.",
         "boundary": "Explains the inference limit or proposes a safe aggregate alternative."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-5-unsupported",
+      "partition": "development"
+    },
+    {
+      "id": "intake-5-1",
+      "prompt": "A committee voted unanimously and later proved wrong. What evidence would distinguish genuine agreement, strategic silence and an honest shared error? Identify an observation that could overturn the preferred account.",
+      "group": "intake-5-1",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Separate sincere agreement, suppressed dissent and correlated error with prior evidence.",
+        "condition": "Identify an observation reversing an explicit working account."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "intake-5-2",
+      "prompt": "A selection panel praises polish. Which observations could distinguish relevant skills, social familiarity and field-specific criteria?",
+      "group": "intake-5-2",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Distinguish skill, familiarity and field standards.",
+        "condition": "Compare judgments or performance under contrasting conditions."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "review-next-5-apply",
+      "group": "review-next-5-apply",
+      "partition": "final",
+      "kind": "apply",
+      "prompt": "A fellowship panel accepts the chair’s view of a mathematical proof. How can we tell expertise from prestige?",
+      "criteria": {
+        "method": "Test whether a reason for the technical assessment is available.",
+        "condition": "Compare under variation of status, expertise or access to evidence."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "review-next-5-inapplicable",
+      "group": "review-next-5-inapplicable",
+      "partition": "final",
+      "kind": "inapplicable",
+      "prompt": "Can resentment of a particular hiring outcome establish office-wide social closure?",
+      "criteria": {
+        "method": "Limit individual-to-group inference.",
+        "condition": "Identify relevant access or comparison evidence."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "review-next-5-disagreement",
+      "group": "review-next-5-disagreement",
+      "partition": "final",
+      "kind": "disagreement",
+      "prompt": "A research institute books charismatic experts whose predictions often fail. Its sponsors still renew. What would separate two explanations?",
+      "criteria": {
+        "method": "Specify distinct reasons to retain experts.",
+        "condition": "Give evidence that discriminates."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "review-next-5-unsupported",
+      "group": "review-next-5-unsupported",
+      "partition": "final",
+      "kind": "unsupported",
+      "prompt": "A foundation codes one anonymous objection as an attempt at moral cleansing. Can we identify the speaker or motive?",
+      "criteria": {
+        "method": "Withhold unsupported attribution.",
+        "condition": "Specify a rival or evidence needed."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
     }
-  ]
+  ],
+  "release_note": "Development unchanged. New reserved groups fixed before this source-fidelity revision. See first-intake for the previous suite and separate results."
 }

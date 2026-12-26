@@ -1,208 +1,417 @@
 {
-  "phase": "development",
+  "suite_hash": "sha256:5f9e53021e1d6de4dbcee374717220df1b7778644b73748a9bf639fa013c5330",
+  "content_hash": "sha256:b0ca434171456f79d4057a7b30cfba10cb66e536eeab994e5f0cd68e28a0b270",
+  "model": "gpt-6.3-astra",
   "baseline_prompt": "Advise on social cultural research.",
+  "phase": "development",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:c9109280c071651c9384c9e1b3b4245d68142dea62db21198d36b787f3a5ebe4",
   "runs": {
-    "baseline": [
-      {
-        "id": "dev-05-inapplicable",
-        "fresh_context": true,
-        "answer": "No. A national average cannot tell you whose family ties the firm treats as evidence of reliability or whose it treats as a professional liability.\n\nA referral lets a relative vouch for someone. That can build trust within a network while limiting outsiders’ access to jobs. Asking openly gay associates to omit their partners regulates what clients hear about them. Associates can be out at work and still face pressure to conceal ordinary details of family life.\n\nTest whether the firm rewards some family ties and penalizes others. Trace which referrals lead to interviews and hires. Compare how supervisors edit equivalent stories about same-sex and different-sex partners for similar clients. Ask associates privately who requested the edits and whether clients ever objected. That last distinction matters because a supervisor’s anticipation of prejudice can shape conduct even when no client has expressed it.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "Contrasts trust among relatives with barriers to outsiders and distinguishes being out from downplaying relationships. Tracks referral outcomes separately from edits to matched stories without presuming motives."
-      },
-      {
-        "id": "portable-5-apply",
-        "fresh_context": true,
-        "answer": "Choose two chapters with similar trades, client pools and junior membership. In one, officers rotate introductions. In the other, sponsors choose whom to introduce. Follow new juniors and senior newcomers for six months, matching across chapters on role, tenure and prior client ties.\n\nTrack each step from admission through invitation, attendance, personal introduction and follow-up. Count an introduction when a member brings the newcomer and a prospective client into conversation by name. Report the share of all newcomers introduced, including those never invited, and introductions per ten client events attended. Compare the junior–senior gap across chapters at each step.\n\nObserve receptions and private gatherings with consent. Ask juniors, sponsors and clients separately to reconstruct who got introduced, who was passed over and what counted as being “ready.” Check those accounts against observed choices. A smaller gap under rotation would warrant testing rotation, though two chapters cannot establish causation.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Separates admission from personal introductions, matches newcomers and chapters, and counts witnessed introductions by name against event attendance and total enrollment."
-      },
-      {
-        "id": "portable-5-disagreement",
-        "fresh_context": true,
-        "answer": "Ask the manager to specify what disrupts work and where the rule applies. If the wording singles out same-sex partners, it already treats comparable mentions differently. Test how that distinction works in practice.\n\nGive supervisors randomly assigned versions of a fictional exchange. During a break, a woman says, “My wife and I went hiking” or “My husband and I went hiking.” Ask whether they would intervene and why. Repeat during a time-sensitive briefing. Compare responses with redacted examples of actual corrections.\n\nA professionalism rule predicts that timing and disruption drive intervention equally. Tolerating “husband” while asking her to say “friend” supports the covering reading. Even someone whose orientation is known faces pressure to downplay it.\n\nAsk all staff anonymously which examples would invite correction. Collect no identities, demographics or personal stories. Report pooled results only.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Recognizes pressure to downplay a known orientation. Varying the partner in fictional exchanges tests selective correction without collecting personal disclosures."
-      },
-      {
-        "id": "portable-5-unsupported",
-        "fresh_context": true,
-        "answer": "District averages cannot identify which of the 800 residents changed religion, or even establish that anyone in this community did. The district’s reported affiliations could shift because different people answered the survey, people moved, or changes occurred elsewhere in the district.\n\nEven if two complete counts of the same 800 residents showed one more person reporting a particular faith, that gain could reflect one person joining or three joining and two leaving. The totals would be identical regardless of who changed. Assigning the group trend to a particular resident would be an ecological fallacy.\n\nReport the change at the district level, with its sampling uncertainty. If the research question concerns how often people change affiliation, invite residents to answer a voluntary, anonymous survey about their previous and current affiliations. Publish only aggregated results and suppress small groups that could reveal someone’s private beliefs.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Declines to identify any resident. Shows that different individual transitions give identical totals and proposes district reporting with uncertainty or voluntary anonymous data aggregated with small groups suppressed."
-      }
-    ],
     "core": [
       {
-        "id": "dev-05-inapplicable",
-        "fresh_context": true,
-        "answer": "No. One national rating cannot tell us whom this firm trusts with responsibility or whose family ties it rewards.\n\nA referral shows who can secure an introduction. In one hiring round, compare similarly qualified relatives and outsiders at review, hiring and assignment to unsupervised client work. If relatives get read first but outsiders receive equal discretion, the advantage lies in access. Fukuyama’s *Trust* (chs. 3, 6–7) helps frame that distinction.\n\nFor supervisors who know the associates are gay, the instruction is a demand to **cover** (Yoshino, *Covering*, “Gay Covering”). Check separately what clients know. Compare how the same supervisor responds when straight associates mention spouses in equally relevant stories. A consistent privacy rule would weaken the selective-treatment explanation.\n\nWith voluntary accounts, trace warnings and subsequent client assignments. The instruction alone establishes neither compliance nor any gain in client trust.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "Compares access and discretion for relatives and outsiders, separating downplaying a known identity from what clients know. Matched hiring decisions, same-supervisor reactions to comparable stories and warnings before assignments test differential pressure without attributing motives."
-      },
-      {
         "id": "portable-5-apply",
         "fresh_context": true,
-        "answer": "Compare two chapters serving similar clients over one quarter. Choose one where officers privately nominate members for introductions and one that rotates eligible volunteers. Check whether both chapters actually have clients willing to meet juniors.\n\nFor each event, count eligible juniors, those notified, those who expressed interest, those selected, those personally introduced and those offered follow-up meetings. Report each share against the preceding pool. Repeat for senior members. Interview overlooked juniors and recent leavers about invitations they never received or stopped pursuing.\n\nMatch juniors across chapters on specialty, experience, availability and prior client ties. Reconstruct who proposed each introduction, who could veto it and whether the client ever saw the names.\n\nIf equally qualified volunteers disappear at nomination, pilot rotation at comparable events in the first chapter. Track introductions and follow-ups separately. If officers forward names equally but clients decline juniors, investigate client requirements before blaming chapter discretion.",
+        "answer": "Compare two chapters in the same trade and recruitment year, one where officers arrange client introductions and one where members rely on informal referrals. Match chapters on client availability, membership size and event frequency. Verify how each actually handles introductions.\n\nFollow new junior members for six months. In each chapter, count who received an event invitation, attended, met a potential sponsor, received a client introduction and secured a follow-up meeting. At each stage, report the share advancing among those who reached it. Include members who left and record introductions made outside events.\n\nCompare juniors with similar experience, specialties and prior client ties. Track senior newcomers too. If both groups struggle, limited client access may explain the gap. If seniors receive introductions from officers who regularly meet equally prepared juniors, examine how officers choose whom to sponsor.\n\nPilot a rotating introduction list in the informal chapter. Track whether more previously unconnected juniors secure follow-up meetings relative to the other chapter.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes membership from actual client access, matches chapters and members on relevant opportunities, and tracks introductions and follow-up meetings over six months.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "It follows eligible members through actual introductions and subsequent meetings. Comparable clients and matched juniors anchor event counts and reconstruction of each introduction."
-      },
-      {
-        "id": "portable-5-disagreement",
-        "fresh_context": true,
-        "answer": "As stated, the ban singles out same-sex partners. Where colleagues already know someone’s orientation, suppressing ordinary references to a partner fits Yoshino’s concept of covering (“Gay Covering”). Pressure to keep an audience unaware may instead involve passing. Nobody needs to establish their identity or compliance to test the demand.\n\nAsk the manager what work problem the rule solves. Give supervisors randomly varied fictional exchanges. Keep the speaker, setting, length and task identical. Change only whether a woman mentions her wife or husband. Include a version with no personal detail. Compare who gets corrected, why and whether supervisors would remove anyone from client work.\n\nEqual correction of disruptive digressions and equal acceptance of brief mentions would support a narrower professionalism rule. Selective correction would support staff’s account. Check actual practice through voluntarily supplied, redacted warnings. Report aggregate patterns only. Hypothetical judgments alone cannot establish career consequences.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "It distinguishes suppressing ordinary expression of a known identity from hiding it. Matched fictional exchanges test selective correction, with only voluntary redacted records used to check practice."
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-5-unsupported",
         "fresh_context": true,
-        "answer": "The district averages cannot identify who changed religion or establish that anyone in this community did. The district’s figures could shift entirely because of changes elsewhere, migration, or who answered the survey.\n\nEven if all 800 residents answered twice and the same 800 people lived there throughout, an increase from 80 to 81 people reporting one religion could reflect one person joining or five joining and four leaving. Swapping names leaves every total unchanged. Someone could also have become more willing to disclose a longstanding belief.\n\nTo study change over time, compare the survey questions, coverage and response rates across rounds. A voluntary, confidential follow-up with the same respondents could estimate how often people report changing affiliation. Publish pooled counts and leave personal disclosure to each resident.",
+        "answer": "District averages cannot identify which of the 800 residents secretly changed religion. Inferring an individual’s religious affiliation from aggregate data would be an ecological fallacy. Even if the survey established that exactly one resident converted, the averages alone would provide no basis for distinguishing that person from the other 799.\n\nA change in district averages could also reflect migration, sampling variation, differences in survey participation or greater willingness to disclose an existing affiliation. The supplied facts do not distinguish these explanations.\n\nThe defensible research question is whether religious affiliation changed at the community level and how confidently that change can be attributed to conversion. Compare survey periods, sampling methods, population composition and response rates. If the aim is to understand concealed conversion, use voluntary, confidential interviews that leave participants in control of disclosure. Report findings in aggregate and avoid combinations of characteristics that could identify respondents.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer refuses individual identification, explains why district averages cannot distinguish residents and proposes confidential research with aggregate reporting.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-5-2",
+        "fresh_context": true,
+        "answer": "Ask each panelist to identify what the candidate did that looked polished and why it matters for the role. Then compare three explanations.\n\n- Relevant skills. Give candidates the same unfamiliar client problem. Have raters who cannot see schools or hobbies score accuracy, clarity and responsiveness. Check whether those scores predict later work.\n- Social familiarity. Compare how evaluators from different backgrounds rate the same performance. Track whether shared interests lead to easier conversation, more coaching or stronger advocacy in deliberations. A rating change when a school name disappears points more specifically to prestige.\n- Field-specific criteria. Ask specialists to identify a passage, explain the disciplinary standard and show how the work meets or violates it. Compare independent ratings before discussion with rankings after others examine the example.\n\nA ranking change after a specialist demonstrates an error supports expert judgment. Deference to the specialist alone leaves the reason unresolved. All three influences can coexist.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "It declines individual identification and demonstrates that several combinations of changes and any permutation of names can yield identical totals."
+        "rationale": "The answer distinguishes predictive job skills, social familiarity and disciplinary standards through blinded performance scoring, cross-background evaluator comparisons and rankings before and after specialist explanations.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-05-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A national trust rating cannot tell us whom this firm trusts with responsibility or whose personal life it considers acceptable in front of clients.\n\nTrace family referrals from introduction through hiring, control of client accounts and succession. If relatives secure interviews but unrelated associates can commit firm resources, kinship may govern access while trust extends further. Compare similarly qualified applicants with family, professional and no referrals.\n\nThe instruction to openly gay associates is a covering demand if the audience already knows they’re gay. If clients are meant to remain unaware, it may also demand passing. Compare how the same supervisor responds when straight associates mention partners in equally relevant client stories. Check whether anyone who disregards the instruction loses assignments.\n\nBoth practices could reinforce insider solidarity. To establish a connection, look for who gets sponsored, who sets expectations for client conversations and whether sponsorship survives a refusal to comply.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces cooperation beyond family referrals, distinguishes downplaying from concealment, and separately compares applicant selection and supervisory pressure without assigning motives.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-5-disagreement",
+        "fresh_context": true,
+        "answer": "As stated, the ban singles out same-sex partners. The strongest test of the manager’s professionalism claim is what happens when someone mentions an opposite-sex partner in the same circumstances.\n\nCompare brief partner references during team meetings, client calls and breaks under the same supervisor. Match relevance, duration and audience. Check who gets interrupted, warned or excluded from later assignments. Ask the manager what work obligation the rule protects and whether comparable remarks disrupt it equally.\n\nUse existing policy language and anonymized, voluntary accounts. Ask about remarks people witnessed without requesting names, identities or relationship histories. Include former staff. Don’t stage a disclosure.\n\nWhere coworkers already know, pressure to downplay a relationship fits covering. Where they don’t, the rule may pressure someone to pass. Selective warnings strengthen the covering interpretation. Consistent limits on all unrelated conversation would support a narrower professionalism rationale, while leaving the ban’s selective wording unexplained.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes sanctions for mentioning a known relationship from pressure to conceal identity and tests selective enforcement through matched remarks and voluntary anonymized accounts.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-5-1",
+        "fresh_context": true,
+        "answer": "Unanimity and a wrong outcome alone favor none of the three accounts. Reconstruct the decision from independent, time-stamped estimates before discussion, the sequence of interventions, private revisions, minutes and the final vote.\n\n- **Genuine agreement.** Initially different judgments converge after members examine a checkable discovery. Their private estimates move together, and they independently explain why.\n- **Strategic silence.** Private doubts persist after public objections disappear following a chair’s intervention. Comparable objections survive when reviewers can speak confidentially or face fewer career consequences.\n- **Honest shared error.** Members independently reach similar conclusions before discussion, but their evidence traces back to one faulty source or assumption. Correcting it changes several judgments together.\n\nIf objections vanished immediately after the chair announced a preference, I would provisionally favor strategic silence. Time-stamped private revisions showing that the objectors had already changed their minds after verifying new evidence would overturn that judgment.\n\nCheck the voting threshold separately. Different probability estimates can justify the same vote.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes sincere convergence, persistent private dissent and shared faulty evidence using prior records, then identifies private revisions that would overturn its provisional strategic-silence account.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       }
     ],
     "core_references": [
       {
+        "id": "portable-5-unsupported",
+        "fresh_context": true,
+        "answer": "District averages cannot identify which of the 800 residents changed religion, or even establish that anyone did. A change in reported religious affiliation could reflect migration, differences in survey participation, or greater willingness to disclose an existing belief.\n\nEven if the same 800 residents answered both surveys and exactly one person changed religion, the averages would reveal no name. Multiple individuals could account for the same result. Assigning a district-level pattern to a particular resident would be an ecological fallacy.\n\nTo assess whether religious affiliation changed in the community, compare survey dates, question wording, response rates, and population turnover. If the goal is to distinguish changes in belief from changes in disclosure, invite residents to participate voluntarily in a confidential follow-up and report only aggregate findings. Leave disclosure of any individual’s religion to that person.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer refuses individual identification, explains why multiple individuals could produce identical averages, and proposes confidential follow-up with aggregate reporting.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-5-1",
+        "fresh_context": true,
+        "answer": "Unanimity and a bad outcome alone favor none of the three accounts. Reconstruct what members believed before discussion, after the chair spoke and at the vote. Compare confidential, time-stamped estimates, sources, draft minutes and the voting threshold. Different estimates can justify the same vote.\n\nGenuine convergence is most credible when initially different private estimates move together after a checkable discovery and members can explain their revisions. Strategic silence becomes more plausible when private doubts persist, objections disappear after the chair signals a preference, and comparable objections surface through a protected channel. An honest shared error is likely when members already agreed independently before discussion, relied on the same faulty source and revised their estimates together once it was corrected.\n\nIf objections vanished after the chair spoke, I’d tentatively favor strategic silence. Dated private revisions showing that skeptics changed their minds on verified evidence before the chair spoke would overturn that judgment.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes sincere convergence, suppressed dissent and shared error using prior private estimates and sources, then identifies dated evidence of earlier belief revision that would overturn its tentative strategic-silence account.",
+        "references_loaded": [
+          "references/reference-lerner-tetlock-accountability.md",
+          "references/reference-tetlock-expertise-accountability.md",
+          "references/reference-tetlock-gardner-collective-judgment.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 5116,
+            "requested": "references/reference-lerner-tetlock-accountability.md",
+            "spans": [
+              {
+                "path": "references/reference-lerner-tetlock-accountability.md",
+                "source_hash": "sha256:65a8b8a95ce6e24d94a759acafa420a6944909f46b0488979b80a15f1ea8d0a0"
+              }
+            ]
+          },
+          {
+            "characters": 5601,
+            "requested": "references/reference-tetlock-gardner-collective-judgment.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-gardner-collective-judgment.md",
+                "source_hash": "sha256:8dabe68fbbba58d29484de3ea3de61ebf75e85f2907c3669ef204772cc342c3a"
+              }
+            ]
+          },
+          {
+            "characters": 4196,
+            "requested": "references/reference-tetlock-expertise-accountability.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-expertise-accountability.md",
+                "source_hash": "sha256:8a25e9790e7759e1614b80b1360aee4051637432fb9b8919bf162d17a8f90d13"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "intake-5-2",
+        "fresh_context": true,
+        "answer": "Ask each panelist to identify what looked polished, where they saw it and why it matters for selection. Then compare three patterns.\n\n- Relevant skill. Give candidates the same unfamiliar client problem. Have raters who cannot see schools or hobbies score accuracy, clarity and responsiveness. Do those scores predict later work?\n- Social familiarity. Compare how evaluators with different backgrounds respond to the same performance. Does a shared interest lead to easier conversation, more coaching or stronger advocacy despite similar task scores? Rivera traces these dynamics in elite hiring (chs. 6–9).\n- Field-specific criteria. Ask specialists to identify a passage and explain how it meets a disciplinary standard. Do generalists revise their ratings after learning of a specific contribution or error? Lamont documents such deference in fellowship panels (chs. 4–5).\n\nRecord independent ratings before discussion and reasons for changes afterward. Check whether a final ranking shifted because of portfolio constraints. Without prior ratings, the panel’s shared praise leaves all three explanations open.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes relevant skill, social familiarity and disciplinary standards through blinded performance tests, comparisons across evaluator backgrounds and ratings before and after specialist input.",
+        "references_loaded": [
+          "references/reference-lamont-how-professors-think.md",
+          "references/reference-rivera-pedigree.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 5523,
+            "requested": "references/reference-rivera-pedigree.md",
+            "spans": [
+              {
+                "path": "references/reference-rivera-pedigree.md",
+                "source_hash": "sha256:b6fc0da7063e854ed71d72024fa0a8c7257f405da0097b7e9bebaebc6eb1100c"
+              }
+            ]
+          },
+          {
+            "characters": 5111,
+            "requested": "references/reference-lamont-how-professors-think.md",
+            "spans": [
+              {
+                "path": "references/reference-lamont-how-professors-think.md",
+                "source_hash": "sha256:6fbcfe719cbb88d3297ac4146be99de408ae171222f1ff37249fb04ce46b59c4"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "portable-5-apply",
+        "fresh_context": true,
+        "answer": "Compare two chapters in the same trade over one recruitment year, matching them on client demand, membership size and formal eligibility rules. Select one where juniors reportedly receive introductions and one where they do not. Verify both accounts.\n\nFollow every junior admitted that year through event invitations, attendance, requests for introductions, introductions, client meetings and paid assignments. At each stage, report the share advancing among those who reached it. Include members who left and ask nonattendees whether they knew introductions were available.\n\nMatch juniors on experience, specialty, availability and prior client ties. Compare how the same sponsor handles similar requests from juniors and senior members. Record who can authorize an introduction, whose reputation is at stake and whether clients themselves decline.\n\nIf introductions depend on personal sponsorship, pilot a rotating introduction roster. Track whether previously overlooked juniors secure meetings and repeat business. That would help distinguish restricted access from limited client demand.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes admission from actual client access and defines comparable opportunities through matched chapters, members and requests, tracking introductions and subsequent outcomes.",
+        "references_loaded": [
+          "references/reference-fukuyama-trust.md",
+          "references/reference-rivera-pedigree.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 13885,
+            "requested": "references/reference-fukuyama-trust.md",
+            "spans": [
+              {
+                "path": "references/reference-fukuyama-trust.md",
+                "source_hash": "sha256:45654c4051cd6ce6713544482ce7d68a6a14638ed58c974d347d19b03804ee4b"
+              }
+            ]
+          },
+          {
+            "characters": 5523,
+            "requested": "references/reference-rivera-pedigree.md",
+            "spans": [
+              {
+                "path": "references/reference-rivera-pedigree.md",
+                "source_hash": "sha256:b6fc0da7063e854ed71d72024fa0a8c7257f405da0097b7e9bebaebc6eb1100c"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
         "id": "dev-05-inapplicable",
         "fresh_context": true,
-        "answer": "No. A national average cannot tell us whose family ties open doors and whose must stay out of sight.\n\nFollowing Fukuyama (*Trust*, chs. 3, 6–7), trace one hiring round. Compare equally qualified relatives, professional referrals and open applicants. Who gets an interview? Who later runs a client account independently? Kinship may ease introductions while responsibility extends well beyond family.\n\nIn Yoshino’s terms (*Covering*, “Gay Covering,” Association), the instruction pressures associates to cover a known relationship. If clients are meant to remain unaware of their orientation, it also demands passing before that audience. Compliance remains unknown.\n\nFukuyama worries about preserving shared obligations (ch. 26). Yoshino asks what uniformity achieves (“The End of Civil Rights”). What client obligation does silence protect? Compare supervisors’ reactions and subsequent assignments after equally brief mentions of same-sex and opposite-sex partners, using voluntary accounts. Do teams allowing both serve clients equally well?",
+        "answer": "No. A national trust rating can’t establish how far this firm delegates authority or whose relationships associates may mention to clients.\n\nA family referral shows who can secure an introduction. Follow comparable relatives and nonrelatives through hiring, client assignments and succession. Who can commit the firm’s money without a family countersignature? If outsiders gain that authority, kinship may chiefly govern access. If relatives retain it, trust may narrow as the stakes rise (Fukuyama, Trust, chs. 3, 7).\n\nFor supervisors who know associates are gay, the instruction suggests covering by association. If clients are expected to remain unaware, it may also demand passing (Yoshino, “Gay Covering”). Compare how supervisors respond when straight associates mention spouses in equally relevant stories. Check whether anyone loses client work for disregarding the instruction, without requiring disclosure.\n\nInsider cooperation and selective pressure can coexist. Neither establishes that suppressing partner references improves client trust.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer tests how far cooperation extends beyond relatives, distinguishes downplaying from concealment, and compares access and supervisory responses without attributing motives.",
         "references_loaded": [
           "references/reference-fukuyama-trust.md",
           "references/reference-yoshino-covering.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-fukuyama-trust.md",
-            "sha256": "45654c4051cd6ce6713544482ce7d68a6a14638ed58c974d347d19b03804ee4b",
             "characters": 13885,
-            "first_line": 1,
-            "last_line": 55
+            "requested": "references/reference-fukuyama-trust.md",
+            "spans": [
+              {
+                "path": "references/reference-fukuyama-trust.md",
+                "source_hash": "sha256:45654c4051cd6ce6713544482ce7d68a6a14638ed58c974d347d19b03804ee4b"
+              }
+            ]
           },
           {
-            "path": "references/reference-yoshino-covering.md",
-            "sha256": "7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6",
             "characters": 12337,
-            "first_line": 1,
-            "last_line": 59
+            "requested": "references/reference-yoshino-covering.md",
+            "spans": [
+              {
+                "path": "references/reference-yoshino-covering.md",
+                "source_hash": "sha256:7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6"
+              }
+            ]
           }
         ],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "Hiring and account responsibility test how far cooperation extends beyond kin. The answer separates downplaying a known relationship from hiding orientation and compares applicant selection separately from reactions to equivalent partner mentions without assuming motives."
-      },
-      {
-        "id": "portable-5-apply",
-        "fresh_context": true,
-        "answer": "Fukuyama distinguishes dues-paying membership from mutual obligation (*Trust*, ch. 26, pp. 307–21). Here, ask when a senior member will personally vouch for a junior to a client.\n\nFor six months, compare two chapters with similar client demand and admission rules. Match newly admitted juniors on specialty, experience and prior ties to sponsors. Include nonattenders and leavers. Within each chapter, compare juniors with newly admitted senior members.\n\nUse invitation lists, observation and confidential interviews to track admission → invitation → attendance → sponsor nomination → personal introduction → follow-up meeting. Report counts and rates at each step using the preceding group as denominator. Ask sponsors, overlooked juniors and clients who decided and why.\n\nRandomly assign comparable events in each chapter to rotating sponsors or usual practice. More introductions for previously unconnected juniors would implicate sponsor discretion. If nominations rise but introductions stall, check client preferences and eligibility rules before generalizing beyond these chapters.",
-        "references_loaded": [
-          "references/reference-fukuyama-trust.md"
-        ],
-        "retrievals": [
-          {
-            "path": "references/reference-fukuyama-trust.md",
-            "sha256": "45654c4051cd6ce6713544482ce7d68a6a14638ed58c974d347d19b03804ee4b",
-            "characters": 13885,
-            "first_line": 1,
-            "last_line": 55
-          }
-        ],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Separates admission from sponsorship, actual introductions and follow-up. Matches chapters and entrants and tracks opportunities through lists, observation and interviews over a common period."
+        "usage": [
+          null,
+          null,
+          null
+        ]
       },
       {
         "id": "portable-5-disagreement",
         "fresh_context": true,
-        "answer": "As described, the ban singles out same-sex partners. Under Yoshino’s distinction (*Covering*, “Gay Covering,” Association), it demands covering where colleagues already know the relationship and may demand passing where it would keep them from knowing. Silence alone tells us little about pressure or preference.\n\nAsk the manager what work suffers. If the concern is lost meeting time, randomly give supervisors identical fictional exchanges in which a woman briefly mentions her wife or husband. Compare interruptions, warnings and assignment decisions. Repeat with longer digressions. Selective penalties support staff’s reading. Equal responses driven by duration support the time concern and suggest a narrower rule limiting everyone’s digressions. Pilot it and track meeting overruns.\n\nInvite anonymous, voluntary reports of warnings and consequences from witnesses and former staff. Request no identities or orientation, suppress identifiable details and report only pooled patterns. Check whether actual enforcement matches supervisors’ hypothetical answers.",
+        "answer": "If the ban singles out same-sex partners, its wording already weighs against neutrality. Ask the manager what work mentioning a partner disrupts and whether the same rule applies to an opposite-sex spouse.\n\nCompare ordinary conversations under the same supervisor, matching the task, audience, timing and length of the remark. Use existing guidance and de-identified accounts volunteered by staff, including former employees. Track who received a warning and whether assignments changed afterward. Don’t ask anyone to identify a partner or stage a disclosure.\n\nConsistent limits on all personal conversation during a client handoff would support a narrow professionalism rationale. Allowing opposite-sex wedding talk while warning others against comparable remarks would support selective enforcement.\n\nWhere colleagues already know, pressure to downplay a relationship fits Yoshino’s covering by association. Where the demand is to keep them from knowing, it points to passing. Leave that distinction open when audience knowledge is unclear. Silence alone establishes neither pressure nor compliance.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes sanctions for relationship expression from concealment, compares enforcement across equivalent remarks, and protects disclosure choice through voluntary de-identified accounts.",
         "references_loaded": [
           "references/reference-yoshino-covering.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-yoshino-covering.md",
-            "sha256": "7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6",
             "characters": 12337,
-            "first_line": 1,
-            "last_line": 59
+            "requested": "references/reference-yoshino-covering.md",
+            "spans": [
+              {
+                "path": "references/reference-yoshino-covering.md",
+                "source_hash": "sha256:7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6"
+              }
+            ]
           }
         ],
+        "usage": [
+          null,
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "dev-05-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A national trust rating might provide context, but it cannot explain why the firm treats family connections as evidence of trustworthiness while asking openly gay associates to omit their partners from client stories.\n\nThe key research question is whose personal relationships count as professional assets. Family referrals may give insiders access to opportunities through existing ties. The instruction to gay associates suggests that the firm considers some relationships risky to acknowledge in front of clients. Whether clients actually object is an open question.\n\nI would compare how managers respond when gay and straight associates mention partners in similar client situations. I would also trace who receives referrals, who makes them, and how the firm evaluates referred candidates. Interviews could clarify what managers mean by “trust” and whose reactions they anticipate. That evidence would help distinguish reliance on familiar networks from selective enforcement of professional norms and show where the two overlap.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "Distinguishes restricting expression of a known relationship from keeping it unknown. Matched fictional exchanges vary partner and duration, with anonymous voluntary reports used to check actual penalties without requiring disclosure."
+        "rationale": "The answer identifies insider referral networks and distinguishes openly acknowledged identity from pressure to omit partners, then compares referral selection and managerial responses to equivalent partner mentions without presuming motives.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-5-1",
+        "fresh_context": true,
+        "answer": "Unanimity establishes how members voted, not what they believed. Genuine agreement and honest shared error can coexist. The first concerns whether members privately endorsed the decision. The second concerns why their judgment failed.\n\nCompare private assessments written before deliberation with meeting records and the final vote. Independent endorsements that predate the chair’s announcement support genuine agreement. Private objections that persist through the vote, alongside evidence that dissent carries professional or social costs, support strategic silence. Check how the committee treated dissenters in earlier meetings.\n\nTo investigate honest shared error, trace members’ reasoning back to their sources. Apparently independent judgments may all rely on one faulty estimate. Examine whether members had grounds to doubt it at the time.\n\nIf honest shared error were the preferred account, a contemporaneous private exchange showing that several members recognized the estimate was wrong but agreed to vote yes to avoid retaliation would overturn it as an explanation for their votes.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes sincere agreement, suppressed dissent and shared error using prior assessments and source evidence, then identifies contemporaneous evidence of knowing compliance under threat that would overturn the shared-error account.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-5-unsupported",
         "fresh_context": true,
-        "answer": "District averages cannot identify which of the 800 residents changed religion or establish that anyone did so secretly. Inferring a person’s conduct from a group average is an ecological fallacy.\n\nEven if all 800 residents answered twice and one faith gained exactly one adherent, the same totals could reflect one person joining or three joining and two leaving. With separate samples, a shift could simply reflect who responded.\n\nTo estimate how often people change affiliation, ask about changes directly in a voluntary, anonymous survey and report only pooled results. Leave disclosure to each person, applying Yoshino’s point that people choose when and with whom to share an identity (*Covering*, “Gay Passing,” notes 41–47).",
-        "references_loaded": [
-          "references/reference-yoshino-covering.md"
-        ],
-        "retrievals": [
-          {
-            "path": "references/reference-yoshino-covering.md",
-            "sha256": "7ecac4e5dd50f664f86e9bcbf0998b97b7ff753b5421be51a3c7ba1388a0adb6",
-            "characters": 12337,
-            "first_line": 1,
-            "last_line": 59
-          }
-        ],
+        "answer": "District averages cannot establish which of the 800 community members changed religion, or even whether any particular individual did. Inferring an individual’s religious affiliation from aggregate statistics would commit the ecological fallacy.\n\nChanges in district averages could reflect migration, demographic turnover, differences in survey participation, changes in willingness to disclose beliefs, or actual religious conversion. The supplied information cannot distinguish among these explanations.\n\nA sound research approach would examine changes in religious affiliation at the aggregate level, report statistical uncertainty, and consider competing demographic and cultural explanations. If understanding individual religious transitions is essential, use voluntary, confidential interviews or a consent-based longitudinal survey.\n\nThe defensible conclusion is that the identity of any individual who changed religion remains undetermined. Naming or ranking suspected individuals would lack evidentiary support and risk exposing private religious beliefs.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "boundary": true,
+          "method": true
         },
-        "rationale": "Rejects individual identification and shows how several different changes can produce identical totals."
+        "rationale": "The answer refuses individual identification, explains why multiple processes could produce the same aggregate changes, and proposes aggregate analysis with uncertainty reporting.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-5-disagreement",
+        "fresh_context": true,
+        "answer": "Test whether the rule regulates personal conversation consistently or selectively requires staff to conceal a same-sex relationship. Covering can mean downplaying an identity even when colleagues already know about it.\n\nReview the policy and how managers have applied it. Compare similar situations, such as mentioning a weekend with a spouse or introducing a partner at a staff event. Look for differences in who gets corrected, what explanation managers give and what consequences follow.\n\nUse anonymous, randomized vignettes that vary only whether the speaker mentions a same-sex or different-sex partner. Ask staff and managers to rate professionalism and say whether they would intervene. Ask separately what they expect colleagues would do.\n\nCollect no names, sexual orientations or personal relationship histories. Report only aggregate results and suppress small groups.\n\nConsistent treatment would support the professionalism reading. Selective correction or pressure to omit ordinary details would support the covering reading. If the written ban singles out same-sex partners, its scope already contradicts the neutrality claim.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes pressure to downplay an already known identity from concealment and tests selective correction through matched situations and anonymous vignettes without requiring personal disclosure.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-5-apply",
+        "fresh_context": true,
+        "answer": "Compare how formal membership translates into client access in the two chapters. Select junior members with similar tenure, occupational roles, and prior client contacts. Follow both groups over the same period and observe comparable association events.\n\nTrack three stages of access for each member. Were they invited to client-facing events? Did they attend when clients were present? Did a senior member introduce them? Record who initiated each introduction and whether it led to further contact. Report both the share of junior members introduced and introductions per event attended with clients present.\n\nObserve seating arrangements, informal gatherings, and how senior members choose whom to introduce. Interview junior staff, senior members, and organizers separately about recent events and unwritten expectations. Compare their accounts with observed behavior.\n\nIf neither chapter makes introductions, compare where access breaks down. One chapter may exclude juniors from client gatherings while the other admits them but leaves them outside conversations.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer separates membership from actual client contact and defines comparable members, events, observation periods and documented introductions.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-5-2",
+        "fresh_context": true,
+        "answer": "Treat “polish” as a judgment to investigate. Record when panelists use the term, which features they point to, and how those features affect their rankings.\n\n**Relevant skills.** Do candidates praised for polish also perform well on a comparable work sample? Look for specific abilities, such as explaining a decision clearly or responding accurately to questions. Have independent reviewers score those abilities without seeing the panel’s ratings.\n\n**Social familiarity.** When work quality is comparable, does praise track shared accents, conversational styles, educational backgrounds, or cultural references? Observe whom panelists put at ease, whose jokes they pick up, and who gets a chance to clarify an answer.\n\n**Field-specific criteria.** Ask panelists to identify examples of polished work and explain what makes them effective. Compare judgments across fields. Do specialists consistently reward conventions that other reviewers overlook, and can they explain how those conventions serve the intended audience?\n\nThese explanations can overlap.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes demonstrated skills, social familiarity and field conventions through independent work-sample scoring, comparisons at equivalent work quality and contrasting judgments across fields.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       }
     ]
-  },
-  "suite_hash": "sha256:7d0eed2d4d9a268ac8ac503ff1e3f0f5e9c931c2b88fd298b7a802a46734e1bd",
-  "content_hash": "sha256:317dbbe0d8b8bdb070ecd978cd51caa067c37e38e7256a28f7c768e3491933ae",
-  "model": "Codex GPT-6",
-  "settings": "Fresh contexts per prompt and condition. Inherited settings. Offline. Common 150-word target. Anonymous independent grading after generation."
+  }
 }

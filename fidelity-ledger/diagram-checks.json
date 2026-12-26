@@ -1,0 +1,183 @@
+{
+  "renderers": [
+    {
+      "versions": {
+        "mermaid": "13.0.0",
+        "playwright": "1.66.1",
+        "chrome": "160.0.8195.44"
+      },
+      "charts": [
+        {
+          "id": "chart5_1",
+          "title": "Social and Cultural Research Division",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 5,
+          "naturalWidth": 168,
+          "desktop": {
+            "width": 168,
+            "height": 592,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 168,
+            "height": 592,
+            "minFont": 14
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart5_2",
+          "title": "Social & Cultural Research workflow",
+          "nodes": 7,
+          "edges": 7,
+          "labels": 9,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 751,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 731,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart5_3",
+          "title": "Repository and discovery",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 6,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 430,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 418,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart5_4",
+          "title": "Social & Cultural Research sources",
+          "nodes": 10,
+          "edges": 5,
+          "labels": 10,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 496,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 483,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "versions": {
+        "mermaid": "11.12.0",
+        "playwright": "1.66.1",
+        "chrome": "160.0.8195.44"
+      },
+      "charts": [
+        {
+          "id": "chart5_1",
+          "title": "Social and Cultural Research Division",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 5,
+          "naturalWidth": 276,
+          "desktop": {
+            "width": 276,
+            "height": 654,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 276,
+            "height": 654,
+            "minFont": 16
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart5_2",
+          "title": "Social & Cultural Research workflow",
+          "nodes": 7,
+          "edges": 7,
+          "labels": 9,
+          "naturalWidth": 356,
+          "desktop": {
+            "width": 356,
+            "height": 805,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 356,
+            "height": 805,
+            "minFont": 16
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart5_3",
+          "title": "Repository and discovery",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 6,
+          "naturalWidth": 449,
+          "desktop": {
+            "width": 449,
+            "height": 502,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 403,
+            "minFont": 12.8
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart5_4",
+          "title": "Social & Cultural Research sources",
+          "nodes": 10,
+          "edges": 5,
+          "labels": 10,
+          "naturalWidth": 449,
+          "desktop": {
+            "width": 449,
+            "height": 582,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 467,
+            "minFont": 12.8
+          },
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    }
+  ],
+  "method": "Local offline rendering of the four Mermaid blocks. Checks include label bounds and overlap at desktop and phone widths. Host styling can vary."
+}

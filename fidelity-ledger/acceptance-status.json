@@ -1,0 +1,47 @@
+{
+  "suite_sha256": "5f9e53021e1d6de4dbcee374717220df1b7778644b73748a9bf639fa013c5330",
+  "runtime": "sha256:b0ca434171456f79d4057a7b30cfba10cb66e536eeab994e5f0cd68e28a0b270",
+  "runs": {
+    "grade-0f794814fb01d3844b1aa110": "sha256:933724859c3981e586fc1179f255df4d425c7f690da2fd40463459b6bf87b45e",
+    "grade-4191b0309ec2a9eab97e8f4e": "sha256:0136a2206f7cd4d41c6d0660f7bd80fe60a2eed8a29c92114370d3cf6e0b18d3",
+    "grade-8f9b71ca475d509302a5ae4c": "sha256:92ee011d93d39f32e2e96d8944c4b092543a35e0652c79778d66416763294287",
+    "grade-f8a0c3f6cc545eb338256ccc": "sha256:ba8611cddc1c6ba58d132cc05b543405887d6b02a784664e84f7ad67fde17b86",
+    "predict-14ef99dc294cfd41f697021b": "sha256:c9109280c071651c9384c9e1b3b4245d68142dea62db21198d36b787f3a5ebe4",
+    "predict-155fb4be7180b098b0fa0423": "sha256:852325eaa06780ae9f0f3f0f07a67beda0b9d59a885303767b6b588be302a5a0",
+    "predict-4b2072d4d3f617fa0adaa08f": "sha256:b0dc029d8e749137407792df09cdcea7f1e813a1fa7b590330534c1863d044df",
+    "predict-5fb2cc7782e801d4f5ebb48f": "sha256:8f1107ccdc2b652fc1b28ebb269e093202be5960ee28dffcf0d2f14517fcace2",
+    "review-ebc319293ade9d90bae0eab3": "sha256:ae81ca9d06ae28fbe7d1c340d3c8b33c9e8e69219e125c1c33aa1a88057d95ce"
+  },
+  "archive": "acceptance-evidence.json.gz",
+  "format": "A gzip-compressed UTF-8 JSON map from relative run paths to unmodified UTF-8 file contents. Extract to an empty folder to verify the prediction and grade manifests.",
+  "development": {
+    "prediction": "predict-14ef99dc294cfd41f697021b",
+    "grade": "grade-f8a0c3f6cc545eb338256ccc",
+    "passed": true,
+    "points": {
+      "baseline": 12,
+      "core": 12,
+      "core_references": 12
+    },
+    "maximum": 12
+  },
+  "final": {
+    "prediction": "predict-5fb2cc7782e801d4f5ebb48f",
+    "grade": "review-ebc319293ade9d90bae0eab3",
+    "passed": true,
+    "points": {
+      "baseline": 8,
+      "core": 8,
+      "core_references": 8
+    },
+    "maximum": 8
+  },
+  "earlier": {
+    "first-development-grade": "grade-0f794814fb01d3844b1aa110",
+    "first-final-pred": "predict-4b2072d4d3f617fa0adaa08f",
+    "first-development-pred": "predict-155fb4be7180b098b0fa0423",
+    "first-judge-grade": "grade-4191b0309ec2a9eab97e8f4e",
+    "first-final-grade": "grade-8f9b71ca475d509302a5ae4c"
+  },
+  "archive_sha256": "5473543ed629d1d3b8c386cf6f6b1d26700238401202ae389bf17d94fa7b5e3d"
+}

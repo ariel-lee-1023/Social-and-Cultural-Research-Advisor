@@ -1,0 +1,44 @@
+{
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "skill_root": ".",
+    "discovery_entry": ".agents/skills/social-and-cultural-research-advisor",
+    "layout": "published-repo",
+    "license": {
+      "spdx_id": "MIT",
+      "standard_text": true,
+      "copyright_notices": [
+        "Copyright (c) 2026 Ariel Lee"
+      ]
+    },
+    "master_body_tokens": 2157,
+    "master_budget": 2750,
+    "master_capabilities": 4,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
+    "references": {
+      "reference-fukuyama-trust.md": {
+        "tokens": 3471,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 31,
+        "budget": 11652
+      },
+      "reference-yoshino-covering.md": {
+        "tokens": 3084,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 8,
+        "budget": 7543
+      }
+    },
+    "books": 2
+  }
+}

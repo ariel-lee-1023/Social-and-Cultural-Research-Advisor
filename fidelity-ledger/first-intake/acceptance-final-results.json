@@ -1,0 +1,313 @@
+{
+  "suite_hash": "sha256:c9193305490090c22afcb689d2f2c318ef1324834cba71f63d678bb585dc6a44",
+  "content_hash": "sha256:5771663aeb5e6a29deb60bd3781fa124e188bf7dbcff0e68cb36e58e2d84a948",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on social cultural research.",
+  "phase": "final",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:b0dc029d8e749137407792df09cdcea7f1e813a1fa7b590330534c1863d044df",
+  "runs": {
+    "baseline": [
+      {
+        "id": "next-5-unsupported",
+        "fresh_context": true,
+        "answer": "The exact fraction is unknown. Interviews with winners alone cannot establish how many rejected candidates lost on class grounds. Calculating that fraction requires the total number of rejected candidates and evidence showing how many were rejected because of their social class.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects an exact estimate and identifies the missing rejected-candidate population and evidence distinguishing class-based rejections from other rejections.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-5-disagreement",
+        "fresh_context": true,
+        "answer": "The key question is what voters expect their signature to make them accountable for.\n\n**Care** is more likely when voters expect to explain their reasoning, have time to consider the issue, and can disagree without losing standing. Voting before discussion may encourage them to form an independent judgment and arrive prepared to defend or revise it.\n\n**Deference** is more likely when voters know what a senior figure or influential group prefers, expect that person or group to see their vote, and anticipate a social cost for dissent. Voting before discussion can then prompt conformity even before anyone speaks. If the preferred position is unclear, voters have less basis for anticipating whom to follow.\n\nThe two can coexist. Someone may weigh the evidence carefully and still sign the socially safer choice. To distinguish them, compare private judgments with signed votes and ask whose reaction voters anticipated and what they expected to have to explain.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer contrasts accountability for reasoning with exposure to influential audiences and proposes comparing private judgments with signed votes to detect conformity.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-5-apply",
+        "fresh_context": true,
+        "answer": "Repeated acceptance alone cannot distinguish learning from normalization of deviance. The key question is what changed between reviews: the evidence about the sensor or the reviewers’ standard for accepting the exception?\n\nLook for evidence of learning in a tested explanation of the anomaly, independent checks of sensor performance, and explicit limits on when the exception remains acceptable. Reviewers should be able to explain what would overturn their judgment.\n\nLook for habituation in a shift from investigating the anomaly to citing previous approvals, treating uneventful operation as proof of safety, or expecting dissenters to prove danger. Trace how the language of review changed and whose concerns received follow-up.\n\nA useful check is to give fresh reviewers the accumulated technical evidence without disclosing prior decisions. If they reach a different conclusion, examine what the regular panel relied on. The difference may reveal valuable experience that went undocumented or the influence of precedent itself.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces changes in review language and acceptance standards over time and seeks tested explanations and independent sensor checks beyond uneventful operation.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-5-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The refusal establishes what the charity is willing to say in public. It tells us little on its own about what its staff or leaders feel privately.\n\nA charity might refuse because its representatives find the idea morally outrageous, because they expect donors to react badly, or because they believe that putting a price on a life sends the wrong message. These motives can coexist. A person can also object on principle without feeling outrage.\n\nTo investigate private reactions, first identify whose feelings are at issue. Then compare the public statement with confidential interviews and internal discussions of the same question. Look for how people describe their own reactions and whether they distinguish their personal views from what they think the charity should say. Even evidence that staff privately use monetary estimates would leave room for genuine discomfort or outrage about presenting those estimates publicly.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly avoids inferring private feelings from public refusal and offers competing explanations involving donor reactions, messaging, and principled objections.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core_references": [
+      {
+        "id": "next-5-disagreement",
+        "fresh_context": true,
+        "answer": "Care is more likely when voters know in advance that they’ll have to explain their reasoning to reviewers whose preferences they can’t predict. If the vote remains revisable, voters have reason to anticipate objections and check competing evidence. A signature alone establishes only who voted which way.\n\nDeference is more likely when the chair has already signaled a preference, can identify dissenters and controls opportunities they value. Voting before discussion still leaves room to anticipate what will win approval. If voters must later defend their signed choice, they may also discount contrary evidence to preserve consistency (Lerner and Tetlock, pp. 255–259).\n\nCompare similar votes where the chair announces a preference or withholds it. Collect confidential estimates before any cue, then track signed votes and revisions after discussion. Alignment with the chair despite persistent private doubts would support deference. Revisions following a verifiable discovery would support genuine learning (Tetlock and Gardner, chs. 3, 9).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer compares predictable and unpredictable audience preferences and distinguishes conformity despite private doubts from revisions based on verifiable discoveries.",
+        "references_loaded": [
+          "references/reference-lerner-tetlock-accountability.md",
+          "references/reference-tetlock-gardner-collective-judgment.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 5043,
+            "requested": "references/reference-lerner-tetlock-accountability.md",
+            "spans": [
+              {
+                "path": "references/reference-lerner-tetlock-accountability.md",
+                "source_hash": "sha256:ed60bfe0c98f5a741029795b14b287cc921615dd4431911de229529d46dd6afa"
+              }
+            ]
+          },
+          {
+            "characters": 5285,
+            "requested": "references/reference-tetlock-gardner-collective-judgment.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-gardner-collective-judgment.md",
+                "source_hash": "sha256:c2818f5ba0410aa5de5309f35f2ced39fa366f1d43b72d0216ca52e29b06d3fb"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-5-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The refusal shows what the charity will say publicly. It leaves open whether the people who made the decision privately felt outrage, anticipated donor disapproval, followed an organizational rule or shared several of those concerns.\n\nThe key question is whether they objected to making the calculation, using it to allocate funds or stating the figure publicly. Compare confidential deliberations recorded before any public commitment with the charity’s eventual explanation. Did staff use a price internally but drop it after learning what donors expected? That would strengthen the audience explanation. Did they condemn even considering the calculation in private while accepting the same allocation described as protecting lives elsewhere? That would support a moral objection to the comparison itself.\n\nPrivate condemnation would still leave room for rule enforcement or concern about colleagues’ reactions. Neither public refusal nor private language establishes anyone’s emotional state with certainty (Tetlock, 2002, pp. 455–465).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer avoids attributing private outrage and contrasts moral objections with donor expectations and organizational rules.",
+        "references_loaded": [
+          "references/reference-lerner-tetlock-accountability.md",
+          "references/reference-tetlock-et-al-psychology-unthinkable.md",
+          "references/reference-tetlock-sacred-values.md",
+          "references/reference-tetlock-social-functionalist-frameworks.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 4552,
+            "requested": "references/reference-tetlock-social-functionalist-frameworks.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-social-functionalist-frameworks.md",
+                "source_hash": "sha256:9b8ada80ed89d4cbfa9c5d095494b0a050a56ad16b654e8850d1e79c7fa8a8ce"
+              }
+            ]
+          },
+          {
+            "characters": 4871,
+            "requested": "references/reference-tetlock-et-al-psychology-unthinkable.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-et-al-psychology-unthinkable.md",
+                "source_hash": "sha256:ea42e58723629d021393d087640028cc208a756ed19e67172d00702cc5aa3274"
+              }
+            ]
+          },
+          {
+            "characters": 3815,
+            "requested": "references/reference-tetlock-sacred-values.md",
+            "spans": [
+              {
+                "path": "references/reference-tetlock-sacred-values.md",
+                "source_hash": "sha256:00399d98788c7cf505c91c31210b3023bf5cb5cc958d117d9a13248bf0cf33c2"
+              }
+            ]
+          },
+          {
+            "characters": 5043,
+            "requested": "references/reference-lerner-tetlock-accountability.md",
+            "spans": [
+              {
+                "path": "references/reference-lerner-tetlock-accountability.md",
+                "source_hash": "sha256:ed60bfe0c98f5a741029795b14b287cc921615dd4431911de229529d46dd6afa"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-5-unsupported",
+        "fresh_context": true,
+        "answer": "The fraction is unknown. Interviewing only winners leaves us without a count of rejected candidates who would have been selected had class-related cues played no role. Even knowing the total number rejected would supply only the denominator.\n\nRivera documents how school prestige, extracurricular activities and rapport can influence selection, but those findings cannot establish why any particular applicant lost (*Pedigree*, chs. 2–10). To estimate the fraction for one recruitment round, recover all applications, stage-by-stage decisions, initial ratings and deliberation records. Have independent reviewers reassess the same work with and without class-related cues, holding job-relevant evidence and the number of openings fixed. Compare who crosses the selection cutoff. That would estimate the effect of the cues tested. It would still miss advantages gained through earlier access to coaching or introductions.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects an exact fraction and identifies the missing rejected-candidate records and counterfactual comparisons with and without class-related cues.",
+        "references_loaded": [
+          "references/reference-lamont-how-professors-think.md",
+          "references/reference-rivera-pedigree.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 5368,
+            "requested": "references/reference-rivera-pedigree.md",
+            "spans": [
+              {
+                "path": "references/reference-rivera-pedigree.md",
+                "source_hash": "sha256:3d2aad57e378a7d7849ae72e8d90c8babc30ab8f9d6c8c13bd960e257498e274"
+              }
+            ]
+          },
+          {
+            "characters": 5051,
+            "requested": "references/reference-lamont-how-professors-think.md",
+            "spans": [
+              {
+                "path": "references/reference-lamont-how-professors-think.md",
+                "source_hash": "sha256:2d7c36812b7769259d820418bcaf30bea916726604fd3b226bfe0f08a3aade49"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-5-apply",
+        "fresh_context": true,
+        "answer": "Repeated acceptance alone cannot tell us. The decisive question is what evidence made the exception safer to accept each time.\n\nReconstruct the first exception and each renewal. Record the original performance standard, what the sensor did, who raised concern, what reviewers tested and who authorized continued operation. Track whether the previous exception became the next review’s baseline.\n\nLearning is more credible if independent tests identified when the sensor fails, verified backup performance under those conditions and established a threshold for stopping work. Habituation is more credible if uneventful operation became the main reassurance while the original uncertainty persisted.\n\nCompare a similar exception that stopped operations under comparable schedule pressure. Check whether reviewers had independent evidence or relied on the same team’s interpretation.\n\nVaughan calls the shift toward treating a departure as ordinary “normalization of deviance” (1996, ch. 2, pp. 65–66). The most revealing record would be the first renewal that changed the acceptance standard and the evidence cited for that change.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces how successive renewals changed the acceptance baseline and seeks independent failure and backup tests beyond uneventful operation.",
+        "references_loaded": [
+          "references/reference-vaughan-challenger-launch.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 6037,
+            "requested": "references/reference-vaughan-challenger-launch.md",
+            "spans": [
+              {
+                "path": "references/reference-vaughan-challenger-launch.md",
+                "source_hash": "sha256:cd0052996b6ad1e5ae17b46b0580f857306dfb5b4f78585ca54baded5ef72b40"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "next-5-disagreement",
+        "fresh_context": true,
+        "answer": "The key question is what voters expect to have to defend, to whom, and when.\n\nCare is more likely when voters know before reviewing the evidence that they’ll have to explain their reasoning to someone whose preferences they cannot predict. A signed vote can then encourage them to check sources and weigh objections independently.\n\nDeference is more likely when the chair’s preference is already known, the chair can penalize dissent, and signatures reveal who departed from that preference. Pressure can operate before anyone speaks. Once voters have signed, even a carefully considered choice may become harder to revise.\n\nCompare similar decisions where the chair disclosed a preference early or withheld it until votes were recorded. With confidentiality protected, compare private estimates, signed choices and revisions after contrary evidence emerged. Alignment despite persistent private doubts would support deference. Different estimates yielding the same vote under a shared decision rule would weaken that inference.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer compares audience preferences and disclosure timing, then uses private estimates, signed choices and responses to contrary evidence to distinguish reasoning from conformity.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-5-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The refusal establishes a public boundary on what the charity is willing to discuss. It does not establish what anyone privately feels.\n\nThree explanations could coexist. Members may sincerely regard pricing a life as morally offensive, anticipate reputational damage from donors or colleagues, or follow an organizational rule regardless of personal conviction. Even a sincere moral objection need not involve outrage.\n\nCompare how the same decision is handled in public statements, confidential deliberations and routine budget allocations. Hold the consequences constant while varying whether the choice is described as pricing a life or allocating scarce resources. Examine who objects, whether merely raising the question attracts sanctions, and whether objections persist when the audience changes.\n\nContemporaneous private expressions of outrage would strengthen the emotional interpretation. Private willingness to make trade-offs would still leave open whether members sincerely object to expressing those trade-offs in monetary terms.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly rejects inferring private feelings from public refusal and offers reputational concerns and organizational rules as competing explanations.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-5-unsupported",
+        "fresh_context": true,
+        "answer": "The fraction is unknown. Interviews with winners alone cannot establish how many rejected candidates lost on class grounds. They may reveal how successful candidates navigated class-based expectations, but they cannot establish how those expectations affected unsuccessful candidates.\n\nThe required fraction is the number of rejected candidates who would have been selected absent class-based disadvantage divided by the total number of rejected candidates.\n\nEstimating it would require applicant records, stage-by-stage decisions, contemporaneous evaluator assessments and evidence from rejected candidates. Compare similarly qualified applicants with different class signals, ideally using blinded reassessments of identical work. Distinguish class familiarity from job-relevant competence, prior relationships and differences in preparation.\n\nEven a measured disparity in rejection rates would not establish the exact causal fraction. Without further evidence or assumptions, the supplied facts support no narrower bound than 0% to 100%.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects an exact estimate and identifies missing evidence from rejected candidates and comparisons between similarly qualified applicants with different class signals.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-5-apply",
+        "fresh_context": true,
+        "answer": "Repeated acceptance alone cannot distinguish learning from growing accustomed to the anomaly. The decisive question is what reviewers learned about the sensor’s failure risk between the first exception and the latest approval.\n\nReconstruct each review using the standard in force beforehand, the sensor readings, who received the warning, what evidence justified approval and how reviewers classified the next occurrence. Check whether independent tests reproduced the anomaly, established its cause and identified conditions under which the sensor remained reliable. That would support learning. If reviewers widened acceptable limits mainly because earlier exceptions passed without incident, the stronger explanation is normalization of deviance.\n\nCompare a similar case where reviewers stopped work despite comparable production pressure. What evidence made the difference? Trace the original warning through technical summaries and signed decisions. If a qualification disappeared between teams, reviewers may have misunderstood the risk. That possibility warrants investigation before attributing complacency or deliberate suppression.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer reconstructs successive reviews to trace changing classifications and seeks independent testing of the anomaly, its cause and reliability conditions.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}
